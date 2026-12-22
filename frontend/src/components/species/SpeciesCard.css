@@ -1,0 +1,84 @@
+.species-card {
+    background: white;
+    border: 1px solid #E2E3D9;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.species-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(24, 59, 43, 0.08);
+}
+
+.species-image {
+    height: 175px;
+    background: #E8EDE3;
+    color: #829B83;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.species-image span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: white;
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+.species-info {
+    padding: 18px;
+}
+
+.species-category {
+    color: #829B83;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.species-info h3 {
+    color: #183B2B;
+    margin: 9px 0 4px;
+    font-size: 17px;
+}
+
+.scientific-name {
+    color: #888;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+}
+
+.species-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.species-meta span {
+    background: #F0F2EA;
+    color: #536B58;
+    padding: 6px 8px;
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+.species-view {
+    margin-top: 17px;
+    border: none;
+    background: transparent;
+    color: #426B4B;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
