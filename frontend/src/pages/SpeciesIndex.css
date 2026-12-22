@@ -1,0 +1,80 @@
+.species-page {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.species-heading {
+    margin-bottom: 30px;
+}
+
+.species-heading h1 {
+    font-family: 'Playfair Display', serif;
+    color: #183B2B;
+    font-size: 36px;
+    margin: 8px 0;
+}
+
+.species-heading > p:last-child {
+    color: #777;
+    font-size: 14px;
+}
+
+.species-toolbar {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.species-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border: 1px solid #E2E3D9;
+    padding: 12px 15px;
+    border-radius: 8px;
+    color: #829B83;
+}
+
+.species-search input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font: inherit;
+}
+
+.species-toolbar select {
+    padding: 12px;
+    border: 1px solid #E2E3D9;
+    background: white;
+    border-radius: 8px;
+}
+
+.species-count {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.species-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 950px) {
+    .species-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .species-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .species-toolbar {
+        flex-direction: column;
+    }
+}

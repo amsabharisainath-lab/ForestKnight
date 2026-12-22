@@ -1,0 +1,149 @@
+.discovery-detail {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.discovery-detail .detail-heading {
+    margin-bottom: 25px;
+}
+
+.discovery-detail .detail-heading h1 {
+    font-family: 'Playfair Display', serif;
+    color: #183B2B;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.discovery-detail .detail-heading p:last-child {
+    color: #777;
+    font-size: 13px;
+}
+
+.investigation-notice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #F1EDE0;
+    color: #76633E;
+    border: 1px solid #E4DCC5;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.investigation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.investigation-panel {
+    background: white;
+    border: 1px solid #E2E3D9;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.investigation-panel h2 {
+    font-family: 'Playfair Display', serif;
+    color: #183B2B;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.investigation-visual {
+    min-height: 190px;
+    background: #E8EDE3;
+    color: #829B83;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.investigation-visual p {
+    color: #536B58;
+    font-size: 13px;
+}
+
+.investigation-visual span {
+    color: #829B83;
+    font-size: 10px;
+}
+
+.detail-novelty {
+    background: #F6F7F2;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.detail-novelty h3 {
+    color: #183B2B;
+    font-size: 34px;
+}
+
+.detail-novelty p {
+    color: #888;
+    font-size: 11px;
+    margin: 5px 0 16px;
+}
+
+.novelty-track {
+    height: 7px;
+    background: #EAECE5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.novelty-fill {
+    height: 100%;
+    background: #829B83;
+    border-radius: 10px;
+}
+
+.discovery-detail .detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #EEEEEA;
+    font-size: 12px;
+}
+
+.discovery-detail .detail-row span {
+    color: #888;
+}
+
+.discovery-detail .detail-row strong {
+    color: #183B2B;
+    text-align: right;
+}
+
+.explanation-title {
+    color: #183B2B;
+    font-size: 14px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+.model-explanation,
+.nearest-description {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.nearest-panel {
+    margin-top: 18px;
+}
+
+@media (max-width: 750px) {
+    .investigation-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,123 @@
+.detail-page {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #536B58;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.detail-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.detail-image {
+    min-height: 330px;
+    background: #E8EDE3;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #829B83;
+}
+
+.detail-image span {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.detail-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #183B2B;
+    margin: 12px 0;
+}
+
+.detail-scientific {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #777;
+}
+
+.detail-status {
+    display: inline-block;
+    margin-top: 20px;
+    background: #E5EDE2;
+    color: #426B4B;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.detail-intro {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #777;
+    font-size: 13px;
+}
+
+.detail-sections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.detail-panel {
+    background: white;
+    border: 1px solid #E2E3D9;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.detail-panel > svg {
+    color: #829B83;
+}
+
+.detail-panel h2 {
+    font-family: 'Playfair Display', serif;
+    color: #183B2B;
+    font-size: 19px;
+    margin: 12px 0 20px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #EEEEEA;
+    font-size: 12px;
+}
+
+.detail-row span {
+    color: #888;
+}
+
+.detail-row strong {
+    color: #183B2B;
+    text-align: right;
+}
+
+.detail-note {
+    color: #888;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .detail-hero,
+    .detail-sections {
+        grid-template-columns: 1fr;
+    }
+}
