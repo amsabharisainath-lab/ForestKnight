@@ -1,0 +1,1201 @@
+site_id,species_id,loss_probability,label,main_reasons
+SITE-001,SP01,0.366537,uncertain,disturbance -0.06; effort -0.20; det_prob_p11 -0.10
+SITE-001,SP02,0.002794,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.09
+SITE-001,SP03,0.608824,likely real loss,disturbance -0.06; effort -0.20; det_prob_p11 -0.10
+SITE-001,SP04,0.017641,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.08
+SITE-001,SP05,0.0,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.13
+SITE-001,SP06,4.7e-05,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.11
+SITE-001,SP07,0.625521,likely real loss,disturbance -0.06; effort -0.20; det_prob_p11 -0.11
+SITE-001,SP08,1.9e-05,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.08
+SITE-001,SP09,0.033255,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.10
+SITE-001,SP10,0.000175,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.12
+SITE-002,SP01,0.050297,misleading (observation change),disturbance -0.07; effort -0.28; det_prob_p11 -0.11
+SITE-002,SP02,0.136764,misleading (observation change),disturbance -0.07; effort -0.28; det_prob_p11 -0.13
+SITE-002,SP03,0.380072,uncertain,disturbance -0.07; effort -0.28; det_prob_p11 -0.10
+SITE-002,SP04,0.009074,misleading (observation change),disturbance -0.07; effort -0.28; det_prob_p11 -0.09
+SITE-002,SP05,0.001329,misleading (observation change),disturbance -0.07; effort -0.28; det_prob_p11 -0.15
+SITE-002,SP06,0.008548,misleading (observation change),disturbance -0.07; effort -0.28; det_prob_p11 -0.15
+SITE-002,SP07,0.519087,uncertain,disturbance -0.07; effort -0.28; det_prob_p11 -0.12
+SITE-002,SP08,0.597752,likely real loss,disturbance -0.07; effort -0.28; det_prob_p11 -0.12
+SITE-002,SP09,0.066047,misleading (observation change),disturbance -0.07; effort -0.29; det_prob_p11 -0.09
+SITE-002,SP10,0.001108,misleading (observation change),disturbance -0.07; effort -0.28; det_prob_p11 -0.16
+SITE-003,SP01,0.029006,uncertain,canopy +0.07; effort -0.07; det_prob_p11 +0.05
+SITE-003,SP02,0.013658,uncertain,canopy +0.07; effort -0.07; det_prob_p11 +0.03
+SITE-003,SP03,0.010477,uncertain,canopy +0.07; effort -0.07; det_prob_p11 +0.06
+SITE-003,SP04,0.007718,uncertain,canopy +0.07; effort -0.07; det_prob_p11 +0.05
+SITE-003,SP05,0.707688,likely real loss,canopy +0.07; effort -0.07; det_prob_p11 +0.06
+SITE-003,SP06,0.007358,uncertain,canopy +0.07; effort -0.07; det_prob_p11 +0.03
+SITE-003,SP07,0.057345,misleading (observation change),canopy +0.07; effort -0.07; det_prob_p11 +0.05
+SITE-003,SP08,0.540857,uncertain,canopy +0.07; effort -0.07; det_prob_p11 +0.02
+SITE-003,SP09,0.012382,uncertain,canopy +0.07; effort -0.10; det_prob_p11 +0.05
+SITE-003,SP10,0.000331,uncertain,canopy +0.07; effort -0.07; det_prob_p11 +0.04
+SITE-004,SP01,0.466641,uncertain,disturbance +0.12; effort -0.38; det_prob_p11 -0.12
+SITE-004,SP02,0.157875,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.13
+SITE-004,SP03,0.465873,uncertain,disturbance +0.12; effort -0.38; det_prob_p11 -0.12
+SITE-004,SP04,0.009894,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.10
+SITE-004,SP05,0.16861,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.16
+SITE-004,SP06,0.004645,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.16
+SITE-004,SP07,0.011572,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.14
+SITE-004,SP08,0.000264,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.13
+SITE-004,SP09,0.040947,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.11
+SITE-004,SP10,0.171557,misleading (observation change),disturbance +0.12; effort -0.38; det_prob_p11 -0.17
+SITE-005,SP01,0.92,likely real loss,canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP02,0.915852,likely real loss,canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP03,0.191411,misleading (observation change),canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP04,0.069601,misleading (observation change),canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP05,0.994944,likely real loss,canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP06,4e-06,uncertain,canopy -0.12; disturbance +0.08; effort -0.05
+SITE-005,SP07,0.976079,likely real loss,canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP08,0.056416,misleading (observation change),canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP09,0.008282,misleading (observation change),canopy -0.12; disturbance +0.08; effort -0.11
+SITE-005,SP10,0.0004,misleading (observation change),canopy -0.12; disturbance +0.08; effort -0.12
+SITE-006,SP01,0.829805,likely real loss,disturbance -0.11; effort -0.35; det_prob_p11 -0.12
+SITE-006,SP02,0.008283,misleading (observation change),disturbance -0.11; effort -0.35; det_prob_p11 -0.14
+SITE-006,SP03,0.380168,uncertain,disturbance -0.11; effort -0.35; det_prob_p11 -0.11
+SITE-006,SP04,0.271184,misleading (observation change),disturbance -0.11; effort -0.35; det_prob_p11 -0.10
+SITE-006,SP05,0.31815,misleading (observation change),disturbance -0.11; effort -0.35; det_prob_p11 -0.16
+SITE-006,SP06,0.049733,misleading (observation change),disturbance -0.11; effort -0.35; det_prob_p11 -0.16
+SITE-006,SP07,0.018501,misleading (observation change),disturbance -0.11; effort -0.35; det_prob_p11 -0.13
+SITE-006,SP08,0.122979,misleading (observation change),disturbance -0.11; effort -0.35; det_prob_p11 -0.13
+SITE-006,SP09,0.004068,misleading (observation change),disturbance -0.11; effort -0.35; det_prob_p11 -0.11
+SITE-006,SP10,0.534455,uncertain,disturbance -0.11; effort -0.35; det_prob_p11 -0.17
+SITE-007,SP01,0.156964,uncertain,canopy -0.05; det_prob_p11 +0.03; raw_detections 1->2
+SITE-007,SP02,0.0006,uncertain,canopy -0.05
+SITE-007,SP03,0.947964,likely real loss,canopy -0.05; det_prob_p11 +0.03; raw_detections 3->0
+SITE-007,SP04,0.038659,uncertain,canopy -0.05; raw_detections 2->3
+SITE-007,SP05,0.001227,uncertain,canopy -0.05; det_prob_p11 +0.03
+SITE-007,SP06,0.004477,uncertain,canopy -0.05; det_prob_p11 +0.02
+SITE-007,SP07,0.009374,uncertain,canopy -0.05; det_prob_p11 +0.03; raw_detections 0->1
+SITE-007,SP08,0.000174,uncertain,canopy -0.05; raw_detections 1->5
+SITE-007,SP09,0.024221,uncertain,canopy -0.05; det_prob_p11 +0.04; raw_detections 0->2
+SITE-007,SP10,0.044499,misleading (observation change),canopy -0.05; raw_detections 1->0
+SITE-008,SP01,0.383741,uncertain,canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP02,0.007098,misleading (observation change),canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP03,0.046974,misleading (observation change),canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP04,0.08298,misleading (observation change),canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP05,0.097282,misleading (observation change),canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP06,0.772066,likely real loss,canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP07,0.295417,misleading (observation change),canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP08,0.674333,likely real loss,canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP09,0.003046,misleading (observation change),canopy -0.26; disturbance +0.17; effort -0.28
+SITE-008,SP10,0.000553,misleading (observation change),canopy -0.26; disturbance +0.17; effort -0.28
+SITE-009,SP01,0.016879,misleading (observation change),canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP02,0.008356,misleading (observation change),canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP03,0.696093,likely real loss,canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP04,0.010666,uncertain,canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP05,0.001346,uncertain,canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP06,0.036655,misleading (observation change),canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP07,0.045911,uncertain,canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP08,2.3e-05,misleading (observation change),canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP09,0.981604,likely real loss,canopy -0.10; disturbance +0.11; effort -0.05
+SITE-009,SP10,0.011753,misleading (observation change),canopy -0.10; disturbance +0.11; effort -0.05
+SITE-010,SP01,0.510876,uncertain,canopy +0.06; disturbance +0.09; raw_detections 5->1
+SITE-010,SP02,0.177539,misleading (observation change),canopy +0.06; disturbance +0.09; raw_detections 5->1
+SITE-010,SP03,0.846854,likely real loss,canopy +0.06; disturbance +0.09; raw_detections 3->0
+SITE-010,SP04,0.311384,misleading (observation change),canopy +0.06; disturbance +0.09; raw_detections 2->0
+SITE-010,SP05,5.1e-05,uncertain,canopy +0.06; disturbance +0.09; raw_detections 0->4
+SITE-010,SP06,0.00136,uncertain,canopy +0.06; disturbance +0.09
+SITE-010,SP07,0.00676,uncertain,canopy +0.06; disturbance +0.09
+SITE-010,SP08,0.008606,uncertain,canopy +0.06; disturbance +0.09; raw_detections 1->2
+SITE-010,SP09,0.002388,uncertain,canopy +0.06; disturbance +0.09; raw_detections 0->2
+SITE-010,SP10,0.000522,uncertain,canopy +0.06; disturbance +0.09; raw_detections 3->5
+SITE-011,SP01,0.899931,likely real loss,disturbance -0.17; effort -0.07; det_prob_p11 -0.03
+SITE-011,SP02,0.030095,uncertain,disturbance -0.17; effort -0.09; raw_detections 1->2
+SITE-011,SP03,0.018921,misleading (observation change),disturbance -0.17; effort -0.09; det_prob_p11 -0.05
+SITE-011,SP04,0.008743,misleading (observation change),disturbance -0.17; effort -0.09; det_prob_p11 -0.03
+SITE-011,SP05,0.003003,misleading (observation change),disturbance -0.17; effort -0.12; det_prob_p11 -0.09
+SITE-011,SP06,0.475339,uncertain,disturbance -0.17; effort -0.10; raw_detections 2->0
+SITE-011,SP07,0.148221,misleading (observation change),disturbance -0.17; effort -0.09; det_prob_p11 -0.04
+SITE-011,SP08,9.5e-05,uncertain,disturbance -0.17; effort -0.09; raw_detections 2->3
+SITE-011,SP09,0.04968,misleading (observation change),disturbance -0.17; effort -0.09; det_prob_p11 -0.05
+SITE-011,SP10,0.0042,misleading (observation change),disturbance -0.17; effort -0.09; det_prob_p11 -0.03
+SITE-012,SP01,0.525719,uncertain,canopy -0.07; disturbance -0.07; effort -0.28
+SITE-012,SP02,0.057963,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP03,0.113244,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP04,0.115166,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP05,0.001071,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP06,0.005201,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP07,0.049862,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP08,9.2e-05,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP09,0.723583,likely real loss,canopy -0.07; disturbance -0.07; effort -0.23
+SITE-012,SP10,0.162895,misleading (observation change),canopy -0.07; disturbance -0.07; effort -0.23
+SITE-013,SP01,0.212478,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.40
+SITE-013,SP02,0.681544,likely real loss,canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP03,0.007384,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP04,0.333861,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP05,0.007133,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP06,0.175169,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP07,0.077948,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP08,0.43992,uncertain,canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP09,0.012621,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.41
+SITE-013,SP10,0.082134,misleading (observation change),canopy -0.14; disturbance +0.14; effort -0.41
+SITE-014,SP01,0.017804,uncertain,canopy +0.05; disturbance -0.10; det_prob_p11 +0.04
+SITE-014,SP02,0.010221,misleading (observation change),canopy +0.05; disturbance -0.10; det_prob_p11 +0.03
+SITE-014,SP03,0.017406,uncertain,canopy +0.05; disturbance -0.10; det_prob_p11 +0.04
+SITE-014,SP04,0.023098,uncertain,canopy +0.05; disturbance -0.10; det_prob_p11 +0.04
+SITE-014,SP05,0.004582,uncertain,canopy +0.05; disturbance -0.10; det_prob_p11 +0.04
+SITE-014,SP06,1.2e-05,uncertain,canopy +0.05; disturbance -0.10; det_prob_p11 +0.03
+SITE-014,SP07,0.007897,uncertain,canopy +0.05; disturbance -0.10; det_prob_p11 +0.04
+SITE-014,SP08,0.313546,misleading (observation change),canopy +0.05; disturbance -0.10; det_prob_p11 +0.03
+SITE-014,SP09,0.980198,likely real loss,canopy +0.05; disturbance -0.10; det_prob_p11 +0.04
+SITE-014,SP10,0.020096,misleading (observation change),canopy +0.05; disturbance -0.10; det_prob_p11 +0.04
+SITE-015,SP01,0.40114,uncertain,canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP02,0.014508,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP03,0.939326,likely real loss,canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP04,0.709123,likely real loss,canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP05,0.948993,likely real loss,canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP06,0.055675,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP07,0.025646,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP08,0.102742,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.39
+SITE-015,SP09,0.026646,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.37
+SITE-015,SP10,0.02776,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.39
+SITE-016,SP01,0.022242,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP02,0.263663,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP03,0.582024,likely real loss,canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP04,0.100263,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP05,0.000912,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP06,0.007859,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP07,0.019797,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP08,0.107559,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP09,0.034533,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-016,SP10,0.001626,misleading (observation change),canopy -0.12; disturbance +0.07; effort -0.38
+SITE-017,SP01,0.003178,uncertain,effort -0.08; raw_detections 0->1
+SITE-017,SP02,0.008095,misleading (observation change),effort -0.08; det_prob_p11 -0.03
+SITE-017,SP03,0.140785,uncertain,effort -0.08; raw_detections 0->1
+SITE-017,SP04,0.001903,uncertain,effort -0.08; raw_detections 0->1
+SITE-017,SP05,1e-06,misleading (observation change),effort -0.08; det_prob_p11 -0.02; raw_detections 4->9
+SITE-017,SP06,2.9e-05,misleading (observation change),effort -0.08; det_prob_p11 -0.03; raw_detections 0->4
+SITE-017,SP07,0.016324,misleading (observation change),effort -0.08; det_prob_p11 -0.02; raw_detections 1->2
+SITE-017,SP08,0.02975,misleading (observation change),effort -0.08; det_prob_p11 -0.03; raw_detections 0->1
+SITE-017,SP09,0.007872,uncertain,effort -0.08; raw_detections 0->2
+SITE-017,SP10,0.007666,misleading (observation change),effort -0.08; det_prob_p11 -0.03; raw_detections 5->3
+SITE-018,SP01,0.02221,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP02,0.004487,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP03,0.98672,likely real loss,canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP04,0.00403,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP05,0.013121,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP06,0.100431,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP07,0.008822,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP08,0.008936,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP09,0.006049,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-018,SP10,0.000958,misleading (observation change),canopy -0.48; disturbance +0.29; effort -0.20
+SITE-019,SP01,0.159086,misleading (observation change),disturbance -0.10; det_prob_p11 +0.02; raw_detections 1->0
+SITE-019,SP02,0.478814,uncertain,disturbance -0.10; raw_detections 3->1
+SITE-019,SP03,0.209116,uncertain,disturbance -0.10; det_prob_p11 +0.02; raw_detections 1->3
+SITE-019,SP04,0.096098,misleading (observation change),disturbance -0.10; raw_detections 6->3
+SITE-019,SP05,0.000816,uncertain,disturbance -0.10; det_prob_p11 +0.02; raw_detections 0->4
+SITE-019,SP06,0.686195,likely real loss,disturbance -0.10; raw_detections 4->0
+SITE-019,SP07,0.450459,uncertain,disturbance -0.10; det_prob_p11 +0.02; raw_detections 1->0
+SITE-019,SP08,0.002674,uncertain,disturbance -0.10
+SITE-019,SP09,0.003382,uncertain,disturbance -0.10; raw_detections 1->3
+SITE-019,SP10,0.002096,uncertain,disturbance -0.10
+SITE-020,SP01,0.011344,misleading (observation change),canopy -0.05; effort -0.11
+SITE-020,SP02,0.718608,likely real loss,canopy -0.05; effort -0.11; raw_detections 6->1
+SITE-020,SP03,0.001097,misleading (observation change),canopy -0.05; effort -0.11; det_prob_p11 +0.02
+SITE-020,SP04,4.7e-05,misleading (observation change),canopy -0.05; effort -0.11; raw_detections 0->5
+SITE-020,SP05,0.02641,misleading (observation change),canopy -0.05; effort -0.11; raw_detections 1->0
+SITE-020,SP06,0.006288,misleading (observation change),canopy -0.05; effort -0.11
+SITE-020,SP07,0.00498,misleading (observation change),canopy -0.05; effort -0.11; raw_detections 0->2
+SITE-020,SP08,0.003833,misleading (observation change),canopy -0.05; effort -0.11; det_prob_p11 -0.02
+SITE-020,SP09,0.000225,misleading (observation change),canopy -0.05; effort -0.11; det_prob_p11 +0.03
+SITE-020,SP10,0.000284,misleading (observation change),canopy -0.05; effort -0.11; raw_detections 1->3
+SITE-021,SP01,0.041525,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP02,0.082746,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP03,0.497278,uncertain,canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP04,0.020238,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP05,0.014515,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP06,0.07478,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP07,0.199814,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP08,0.000224,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP09,0.066037,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-021,SP10,0.014379,misleading (observation change),canopy -0.05; disturbance +0.10; effort -0.31
+SITE-022,SP01,0.00296,misleading (observation change),canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP02,0.033305,misleading (observation change),canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP03,0.033041,misleading (observation change),canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP04,0.009772,misleading (observation change),canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP05,0.95621,likely real loss,canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP06,4e-05,misleading (observation change),canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP07,0.909232,likely real loss,canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP08,0.002521,uncertain,canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP09,0.005109,misleading (observation change),canopy +0.10; disturbance -0.08; effort -0.09
+SITE-022,SP10,0.001226,misleading (observation change),canopy +0.10; disturbance -0.08; effort -0.09
+SITE-023,SP01,0.629954,likely real loss,disturbance +0.22; effort -0.07; det_prob_p11 +0.02
+SITE-023,SP02,0.044348,misleading (observation change),disturbance +0.22; effort -0.07; det_prob_p11 +0.03
+SITE-023,SP03,0.837304,likely real loss,disturbance +0.22; effort -0.07; raw_detections 2->0
+SITE-023,SP04,0.022722,uncertain,disturbance +0.22; effort -0.07; raw_detections 0->3
+SITE-023,SP05,0.007148,uncertain,disturbance +0.22; effort -0.09
+SITE-023,SP06,0.294858,misleading (observation change),disturbance +0.22; effort -0.07; det_prob_p11 +0.03
+SITE-023,SP07,0.00803,uncertain,disturbance +0.22; effort -0.07; det_prob_p11 +0.02
+SITE-023,SP08,0.0,uncertain,disturbance +0.22; effort -0.07; det_prob_p11 +0.03
+SITE-023,SP09,6.5e-05,uncertain,disturbance +0.22; effort -0.07; raw_detections 0->5
+SITE-023,SP10,6.1e-05,uncertain,disturbance +0.22; effort -0.07; det_prob_p11 +0.04
+SITE-024,SP01,0.018988,misleading (observation change),disturbance -0.07; effort -0.10; det_prob_p11 -0.05
+SITE-024,SP02,0.053012,misleading (observation change),disturbance -0.07; effort -0.08; det_prob_p11 -0.06
+SITE-024,SP03,0.962092,likely real loss,disturbance -0.07; effort -0.11; det_prob_p11 -0.05
+SITE-024,SP04,0.027019,misleading (observation change),disturbance -0.07; effort -0.11; det_prob_p11 -0.05
+SITE-024,SP05,0.095639,misleading (observation change),disturbance -0.07; effort -0.11; det_prob_p11 -0.07
+SITE-024,SP06,2.9e-05,misleading (observation change),disturbance -0.07; effort -0.13; det_prob_p11 -0.07
+SITE-024,SP07,0.307747,misleading (observation change),disturbance -0.07; effort -0.11; det_prob_p11 -0.07
+SITE-024,SP08,0.005392,misleading (observation change),disturbance -0.07; effort -0.11; det_prob_p11 -0.07
+SITE-024,SP09,0.004592,misleading (observation change),disturbance -0.07; effort -0.11; det_prob_p11 -0.05
+SITE-024,SP10,0.000137,misleading (observation change),disturbance -0.07; effort -0.10; det_prob_p11 -0.07
+SITE-025,SP01,0.90993,likely real loss,effort +0.09; det_prob_p11 +0.05; raw_detections 4->2
+SITE-025,SP02,0.501346,uncertain,effort +0.09; det_prob_p11 +0.03; raw_detections 3->0
+SITE-025,SP03,4.6e-05,uncertain,effort +0.09; det_prob_p11 +0.05; raw_detections 2->6
+SITE-025,SP04,0.003196,uncertain,effort +0.09; det_prob_p11 +0.05; raw_detections 0->3
+SITE-025,SP05,0.00052,uncertain,effort +0.09; det_prob_p11 +0.05; raw_detections 0->1
+SITE-025,SP06,4e-05,uncertain,effort +0.09; det_prob_p11 +0.04; raw_detections 3->7
+SITE-025,SP07,0.00392,uncertain,effort +0.09; det_prob_p11 +0.05; raw_detections 0->1
+SITE-025,SP08,0.003617,uncertain,effort +0.09; det_prob_p11 +0.03
+SITE-025,SP09,0.002152,uncertain,effort +0.09; det_prob_p11 +0.05
+SITE-025,SP10,0.000706,uncertain,effort +0.09; det_prob_p11 +0.05
+SITE-026,SP01,0.005599,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.12
+SITE-026,SP02,0.038809,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.12
+SITE-026,SP03,0.248981,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.11
+SITE-026,SP04,0.006554,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.10
+SITE-026,SP05,0.000428,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.16
+SITE-026,SP06,0.001651,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.14
+SITE-026,SP07,0.007204,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.13
+SITE-026,SP08,0.292724,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.11
+SITE-026,SP09,0.359259,uncertain,disturbance -0.06; effort -0.22; det_prob_p11 -0.11
+SITE-026,SP10,0.000569,misleading (observation change),disturbance -0.06; effort -0.22; det_prob_p11 -0.15
+SITE-027,SP01,0.383851,uncertain,canopy -0.14; disturbance +0.10; effort -0.13
+SITE-027,SP02,0.953614,likely real loss,canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP03,0.7701,likely real loss,canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP04,0.223101,misleading (observation change),canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP05,0.001599,misleading (observation change),canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP06,7.7e-05,misleading (observation change),canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP07,0.754534,likely real loss,canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP08,0.000374,misleading (observation change),canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP09,0.005601,misleading (observation change),canopy -0.14; disturbance +0.10; effort -0.14
+SITE-027,SP10,0.087787,misleading (observation change),canopy -0.14; disturbance +0.10; effort -0.14
+SITE-028,SP01,0.000986,uncertain,disturbance -0.12; raw_detections 0->6
+SITE-028,SP02,0.045673,uncertain,disturbance -0.12
+SITE-028,SP03,0.894474,likely real loss,disturbance -0.12; raw_detections 3->2
+SITE-028,SP04,0.025873,uncertain,disturbance -0.12
+SITE-028,SP05,0.091102,uncertain,disturbance -0.12; raw_detections 3->4
+SITE-028,SP06,0.000246,uncertain,disturbance -0.12; raw_detections 4->5
+SITE-028,SP07,0.001694,uncertain,disturbance -0.12; raw_detections 1->4
+SITE-028,SP08,0.013164,misleading (observation change),disturbance -0.12; raw_detections 4->2
+SITE-028,SP09,0.005589,uncertain,disturbance -0.12; raw_detections 0->2
+SITE-028,SP10,0.000546,uncertain,disturbance -0.12
+SITE-029,SP01,0.547996,uncertain,canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP02,0.01342,misleading (observation change),canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP03,0.82293,likely real loss,canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP04,0.019971,misleading (observation change),canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP05,0.011583,misleading (observation change),canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP06,0.022242,misleading (observation change),canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP07,0.015468,misleading (observation change),canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP08,0.593472,likely real loss,canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP09,0.009275,misleading (observation change),canopy -0.49; disturbance +0.26; effort -0.24
+SITE-029,SP10,0.99813,likely real loss,canopy -0.49; disturbance +0.26; effort -0.24
+SITE-030,SP01,0.972893,likely real loss,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP02,0.005701,uncertain,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP03,0.025604,uncertain,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP04,0.109956,uncertain,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP05,0.059622,misleading (observation change),canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP06,0.879221,likely real loss,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP07,0.042431,uncertain,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP08,1.3e-05,uncertain,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP09,0.740737,likely real loss,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-030,SP10,0.004439,uncertain,canopy -0.10; disturbance +0.08; effort -0.09
+SITE-031,SP01,0.083473,uncertain,det_prob_p11 +0.05
+SITE-031,SP02,0.000503,uncertain,raw_detections 2->5
+SITE-031,SP03,0.415162,uncertain,det_prob_p11 +0.05; raw_detections 4->3
+SITE-031,SP04,0.052815,uncertain,det_prob_p11 +0.04; raw_detections 2->4
+SITE-031,SP05,0.828451,likely real loss,det_prob_p11 +0.05
+SITE-031,SP06,0.849115,likely real loss,det_prob_p11 +0.02; raw_detections 6->1
+SITE-031,SP07,0.96703,likely real loss,det_prob_p11 +0.05; raw_detections 4->1
+SITE-031,SP08,0.906381,likely real loss,raw_detections 4->1
+SITE-031,SP09,0.00255,uncertain,det_prob_p11 +0.06; raw_detections 2->4
+SITE-031,SP10,0.002465,uncertain,det_prob_p11 +0.03; raw_detections 3->5
+SITE-032,SP01,0.881252,likely real loss,disturbance +0.11; effort -0.11; det_prob_p11 -0.07
+SITE-032,SP02,0.001655,misleading (observation change),disturbance +0.11; effort -0.11; det_prob_p11 -0.03
+SITE-032,SP03,0.396002,uncertain,disturbance +0.11; effort -0.11; det_prob_p11 -0.08
+SITE-032,SP04,0.077749,misleading (observation change),disturbance +0.11; effort -0.11; det_prob_p11 -0.06
+SITE-032,SP05,0.982582,likely real loss,disturbance +0.11; effort -0.11; det_prob_p11 -0.09
+SITE-032,SP06,0.149107,misleading (observation change),disturbance +0.11; effort -0.11; det_prob_p11 -0.03
+SITE-032,SP07,0.008914,misleading (observation change),disturbance +0.11; effort -0.11; det_prob_p11 -0.07
+SITE-032,SP08,0.001345,uncertain,disturbance +0.11; effort -0.06
+SITE-032,SP09,0.03255,misleading (observation change),disturbance +0.11; effort -0.10; det_prob_p11 -0.08
+SITE-032,SP10,0.022458,misleading (observation change),disturbance +0.11; effort -0.11; det_prob_p11 -0.04
+SITE-033,SP01,0.178741,misleading (observation change),canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP02,0.07826,misleading (observation change),canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP03,0.282515,misleading (observation change),canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP04,0.007408,misleading (observation change),canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP05,0.93116,likely real loss,canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP06,0.788155,likely real loss,canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP07,0.932642,likely real loss,canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP08,0.685166,likely real loss,canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP09,0.003844,misleading (observation change),canopy -0.27; disturbance +0.18; effort -0.37
+SITE-033,SP10,0.686026,likely real loss,canopy -0.27; disturbance +0.18; effort -0.37
+SITE-034,SP01,0.005451,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.05
+SITE-034,SP02,0.00915,misleading (observation change),canopy -0.10; effort -0.06; det_prob_p11 -0.07
+SITE-034,SP03,0.95609,likely real loss,canopy -0.10; effort -0.08; det_prob_p11 -0.04
+SITE-034,SP04,0.002544,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.04
+SITE-034,SP05,0.003679,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.06
+SITE-034,SP06,0.087467,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.08
+SITE-034,SP07,0.004046,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.06
+SITE-034,SP08,0.000558,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.08
+SITE-034,SP09,0.003921,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.04
+SITE-034,SP10,0.020284,misleading (observation change),canopy -0.10; effort -0.08; det_prob_p11 -0.08
+SITE-035,SP01,0.023454,misleading (observation change),canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP02,0.005174,misleading (observation change),canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP03,0.827997,likely real loss,canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP04,0.052224,misleading (observation change),canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP05,0.982196,likely real loss,canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP06,0.000236,misleading (observation change),canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP07,0.984747,likely real loss,canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP08,0.003837,misleading (observation change),canopy -0.43; disturbance +0.27; effort -0.12
+SITE-035,SP09,0.852417,likely real loss,canopy -0.43; disturbance +0.27; effort -0.17
+SITE-035,SP10,0.011449,misleading (observation change),canopy -0.43; disturbance +0.27; effort -0.17
+SITE-036,SP01,0.040542,uncertain,disturbance -0.10; raw_detections 1->4
+SITE-036,SP02,0.009269,misleading (observation change),disturbance -0.10; det_prob_p11 -0.03
+SITE-036,SP03,0.121781,uncertain,disturbance -0.10; raw_detections 1->2
+SITE-036,SP04,0.006617,uncertain,disturbance -0.10; raw_detections 0->2
+SITE-036,SP05,0.776291,likely real loss,disturbance -0.10; raw_detections 6->1
+SITE-036,SP06,0.033036,misleading (observation change),disturbance -0.10; raw_detections 4->3
+SITE-036,SP07,0.006372,uncertain,disturbance -0.10; raw_detections 0->2
+SITE-036,SP08,0.006397,uncertain,disturbance -0.10
+SITE-036,SP09,0.01689,uncertain,disturbance -0.10; raw_detections 0->1
+SITE-036,SP10,0.004949,uncertain,disturbance -0.10; effort +0.06
+SITE-037,SP01,0.005499,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.13
+SITE-037,SP02,0.008553,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.10
+SITE-037,SP03,0.861703,likely real loss,canopy -0.09; disturbance +0.09; effort -0.12
+SITE-037,SP04,0.013322,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.12
+SITE-037,SP05,0.995934,likely real loss,canopy -0.09; disturbance +0.09; effort -0.15
+SITE-037,SP06,0.159546,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.09
+SITE-037,SP07,0.002272,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.12
+SITE-037,SP08,0.000643,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.12
+SITE-037,SP09,0.001413,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.12
+SITE-037,SP10,0.000754,misleading (observation change),canopy -0.09; disturbance +0.09; effort -0.12
+SITE-038,SP01,0.007519,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.13
+SITE-038,SP02,0.001496,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.09
+SITE-038,SP03,0.035644,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.14
+SITE-038,SP04,0.004434,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.12
+SITE-038,SP05,0.000529,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.18
+SITE-038,SP06,0.000227,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.11
+SITE-038,SP07,0.573294,likely real loss,disturbance -0.06; effort -0.20; det_prob_p11 -0.15
+SITE-038,SP08,0.035128,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.09
+SITE-038,SP09,0.011124,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.14
+SITE-038,SP10,0.171682,misleading (observation change),disturbance -0.06; effort -0.20; det_prob_p11 -0.14
+SITE-039,SP01,0.770472,likely real loss,canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP02,0.043317,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP03,0.119434,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP04,0.184545,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP05,0.001078,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP06,0.003535,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP07,0.054873,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP08,0.151342,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP09,0.029601,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-039,SP10,0.163627,misleading (observation change),canopy -0.18; disturbance +0.23; effort -0.29
+SITE-040,SP01,0.163895,misleading (observation change),canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP02,0.159182,misleading (observation change),canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP03,0.078066,misleading (observation change),canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP04,0.056233,misleading (observation change),canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP05,0.882912,likely real loss,canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP06,0.953678,likely real loss,canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP07,0.029946,misleading (observation change),canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP08,0.686143,likely real loss,canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP09,0.553216,uncertain,canopy -0.45; disturbance +0.37; effort -0.15
+SITE-040,SP10,0.039478,misleading (observation change),canopy -0.45; disturbance +0.37; effort -0.15
+SITE-041,SP01,0.002122,misleading (observation change),disturbance -0.07; effort -0.14; det_prob_p11 -0.09
+SITE-041,SP02,0.002338,misleading (observation change),disturbance -0.07; effort -0.14; det_prob_p11 -0.05
+SITE-041,SP03,0.723024,likely real loss,disturbance -0.07; effort -0.14; det_prob_p11 -0.10
+SITE-041,SP04,0.0093,misleading (observation change),disturbance -0.07; effort -0.17; det_prob_p11 -0.08
+SITE-041,SP05,0.001372,misleading (observation change),disturbance -0.07; effort -0.14; det_prob_p11 -0.12
+SITE-041,SP06,0.000908,misleading (observation change),disturbance -0.07; effort -0.15; det_prob_p11 -0.08
+SITE-041,SP07,0.582339,likely real loss,disturbance -0.07; effort -0.14; det_prob_p11 -0.10
+SITE-041,SP08,0.008817,misleading (observation change),disturbance -0.07; effort -0.14; det_prob_p11 -0.04
+SITE-041,SP09,0.562146,likely real loss,disturbance -0.07; effort -0.14; det_prob_p11 -0.10
+SITE-041,SP10,0.197192,misleading (observation change),disturbance -0.07; effort -0.15; det_prob_p11 -0.11
+SITE-042,SP01,0.021414,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.10
+SITE-042,SP02,0.004012,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.13
+SITE-042,SP03,0.023774,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.09
+SITE-042,SP04,0.008819,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.09
+SITE-042,SP05,0.000155,misleading (observation change),disturbance -0.09; effort -0.31; det_prob_p11 -0.14
+SITE-042,SP06,0.032012,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.15
+SITE-042,SP07,0.009689,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.12
+SITE-042,SP08,0.035254,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.13
+SITE-042,SP09,0.00353,misleading (observation change),disturbance -0.09; effort -0.33; det_prob_p11 -0.09
+SITE-042,SP10,0.601732,likely real loss,disturbance -0.09; effort -0.33; det_prob_p11 -0.16
+SITE-043,SP01,0.020146,misleading (observation change),effort -0.36; det_prob_p11 -0.08
+SITE-043,SP02,0.07939,misleading (observation change),effort -0.36; det_prob_p11 -0.10; raw_detections 4->1
+SITE-043,SP03,0.637629,likely real loss,effort -0.36; det_prob_p11 -0.07; raw_detections 3->1
+SITE-043,SP04,0.008694,misleading (observation change),effort -0.36; det_prob_p11 -0.07; raw_detections 0->1
+SITE-043,SP05,0.002827,misleading (observation change),effort -0.36; det_prob_p11 -0.11
+SITE-043,SP06,0.055013,misleading (observation change),effort -0.36; det_prob_p11 -0.11; raw_detections 3->2
+SITE-043,SP07,0.009938,misleading (observation change),effort -0.36; det_prob_p11 -0.09; raw_detections 1->4
+SITE-043,SP08,0.252717,misleading (observation change),effort -0.37; det_prob_p11 -0.11; raw_detections 2->0
+SITE-043,SP09,0.006877,misleading (observation change),effort -0.36; det_prob_p11 -0.07
+SITE-043,SP10,0.017245,misleading (observation change),effort -0.36; det_prob_p11 -0.12
+SITE-044,SP01,0.014762,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP02,0.924707,likely real loss,canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP03,0.825484,likely real loss,canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP04,0.010729,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP05,0.012245,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP06,0.324117,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP07,0.008473,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP08,0.241337,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP09,0.004675,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-044,SP10,0.003098,misleading (observation change),canopy -0.32; disturbance +0.16; effort -0.29
+SITE-045,SP01,0.112234,misleading (observation change),canopy -0.29; disturbance +0.19; effort -0.24
+SITE-045,SP02,0.002943,misleading (observation change),canopy -0.29; disturbance +0.19; effort -0.24
+SITE-045,SP03,0.600458,likely real loss,canopy -0.29; disturbance +0.19; effort -0.24
+SITE-045,SP04,0.195507,misleading (observation change),canopy -0.29; disturbance +0.19; effort -0.21
+SITE-045,SP05,0.052683,misleading (observation change),canopy -0.29; disturbance +0.19; effort -0.24
+SITE-045,SP06,0.02166,misleading (observation change),canopy -0.29; disturbance +0.19; effort -0.24
+SITE-045,SP07,0.974436,likely real loss,canopy -0.29; disturbance +0.19; effort -0.24
+SITE-045,SP08,0.003771,misleading (observation change),canopy -0.29; disturbance +0.19; effort -0.24
+SITE-045,SP09,0.673484,likely real loss,canopy -0.29; disturbance +0.19; effort -0.26
+SITE-045,SP10,0.990984,likely real loss,canopy -0.29; disturbance +0.19; effort -0.24
+SITE-046,SP01,0.075521,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP02,0.010939,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP03,0.901858,likely real loss,canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP04,0.002476,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP05,0.001871,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP06,0.000355,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP07,0.012685,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP08,1e-06,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP09,0.008889,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.32
+SITE-046,SP10,0.048798,misleading (observation change),canopy -0.20; disturbance +0.19; effort -0.35
+SITE-047,SP01,0.290923,misleading (observation change),canopy -0.26; effort -0.31; det_prob_p11 -0.10
+SITE-047,SP02,0.053431,misleading (observation change),canopy -0.26; effort -0.31; det_prob_p11 -0.12
+SITE-047,SP03,0.835629,likely real loss,canopy -0.26; effort -0.31; det_prob_p11 -0.11
+SITE-047,SP04,0.023683,misleading (observation change),canopy -0.26; effort -0.31; det_prob_p11 -0.09
+SITE-047,SP05,0.010648,misleading (observation change),canopy -0.26; effort -0.31; det_prob_p11 -0.13
+SITE-047,SP06,0.591975,likely real loss,canopy -0.26; effort -0.31; det_prob_p11 -0.13
+SITE-047,SP07,0.57501,likely real loss,canopy -0.26; effort -0.33; det_prob_p11 -0.13
+SITE-047,SP08,0.014391,misleading (observation change),canopy -0.26; effort -0.33; det_prob_p11 -0.12
+SITE-047,SP09,0.021599,misleading (observation change),canopy -0.26; effort -0.31; det_prob_p11 -0.09
+SITE-047,SP10,0.365185,uncertain,canopy -0.26; effort -0.31; det_prob_p11 -0.15
+SITE-048,SP01,0.008849,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP02,0.005018,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP03,0.923953,likely real loss,canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP04,0.009419,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP05,0.000645,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP06,0.160238,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP07,0.341266,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP08,0.5044,uncertain,canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP09,0.00422,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-048,SP10,0.001139,misleading (observation change),canopy -0.21; disturbance +0.37; effort -0.26
+SITE-049,SP01,0.457188,uncertain,disturbance -0.09; effort -0.29; det_prob_p11 -0.13
+SITE-049,SP02,0.127524,misleading (observation change),disturbance -0.09; effort -0.29; det_prob_p11 -0.13
+SITE-049,SP03,0.265704,misleading (observation change),disturbance -0.09; effort -0.29; det_prob_p11 -0.12
+SITE-049,SP04,0.088577,misleading (observation change),disturbance -0.09; effort -0.29; det_prob_p11 -0.11
+SITE-049,SP05,0.18784,misleading (observation change),disturbance -0.09; effort -0.29; det_prob_p11 -0.17
+SITE-049,SP06,0.404743,uncertain,disturbance -0.09; effort -0.29; det_prob_p11 -0.15
+SITE-049,SP07,0.39562,uncertain,disturbance -0.09; effort -0.29; det_prob_p11 -0.14
+SITE-049,SP08,0.011334,misleading (observation change),disturbance -0.09; effort -0.29; det_prob_p11 -0.12
+SITE-049,SP09,0.025937,misleading (observation change),disturbance -0.09; effort -0.28; det_prob_p11 -0.12
+SITE-049,SP10,0.070728,misleading (observation change),disturbance -0.09; effort -0.29; det_prob_p11 -0.16
+SITE-050,SP01,0.097513,misleading (observation change),disturbance +0.12; effort -0.26; det_prob_p11 -0.08
+SITE-050,SP02,0.201141,misleading (observation change),disturbance +0.12; effort -0.25; det_prob_p11 -0.08
+SITE-050,SP03,0.384293,uncertain,disturbance +0.12; effort -0.25; det_prob_p11 -0.07
+SITE-050,SP04,0.048768,misleading (observation change),disturbance +0.12; effort -0.25; det_prob_p11 -0.07
+SITE-050,SP05,0.933957,likely real loss,disturbance +0.12; effort -0.25; det_prob_p11 -0.11
+SITE-050,SP06,0.000646,misleading (observation change),disturbance +0.12; effort -0.25; det_prob_p11 -0.10
+SITE-050,SP07,0.120879,misleading (observation change),disturbance +0.12; effort -0.25; det_prob_p11 -0.09
+SITE-050,SP08,0.006853,misleading (observation change),disturbance +0.12; effort -0.25; det_prob_p11 -0.08
+SITE-050,SP09,0.8295,likely real loss,disturbance +0.12; effort -0.25; det_prob_p11 -0.07
+SITE-050,SP10,0.010759,misleading (observation change),disturbance +0.12; effort -0.25; det_prob_p11 -0.11
+SITE-051,SP01,0.157534,misleading (observation change),canopy -0.07; disturbance +0.20; det_prob_p11 +0.03
+SITE-051,SP02,0.024302,uncertain,canopy -0.07; disturbance +0.20; det_prob_p11 +0.04
+SITE-051,SP03,0.03018,uncertain,canopy -0.07; disturbance +0.20; det_prob_p11 +0.03
+SITE-051,SP04,0.003558,uncertain,canopy -0.07; disturbance +0.20; det_prob_p11 +0.03
+SITE-051,SP05,0.002702,uncertain,canopy -0.07; disturbance +0.20; det_prob_p11 +0.04
+SITE-051,SP06,0.938935,likely real loss,canopy -0.07; disturbance +0.20; det_prob_p11 +0.05
+SITE-051,SP07,0.046941,uncertain,canopy -0.07; disturbance +0.20; det_prob_p11 +0.03
+SITE-051,SP08,0.003992,misleading (observation change),canopy -0.07; disturbance +0.20; det_prob_p11 +0.04
+SITE-051,SP09,0.010721,uncertain,canopy -0.07; disturbance +0.20; det_prob_p11 +0.03
+SITE-051,SP10,0.003463,misleading (observation change),canopy -0.07; disturbance +0.20; det_prob_p11 +0.05
+SITE-052,SP01,0.093704,misleading (observation change),canopy -0.45; effort -0.13; det_prob_p11 -0.03
+SITE-052,SP02,0.005543,uncertain,canopy -0.45; effort -0.09
+SITE-052,SP03,0.949502,likely real loss,canopy -0.45; effort -0.09; det_prob_p11 -0.04
+SITE-052,SP04,0.124141,misleading (observation change),canopy -0.45; effort -0.09; det_prob_p11 -0.02
+SITE-052,SP05,0.04334,misleading (observation change),canopy -0.45; effort -0.09; det_prob_p11 -0.04
+SITE-052,SP06,0.03531,misleading (observation change),canopy -0.45; effort -0.09; raw_detections 4->3
+SITE-052,SP07,0.008561,misleading (observation change),canopy -0.45; effort -0.09; det_prob_p11 -0.03
+SITE-052,SP08,0.000338,uncertain,canopy -0.45; effort -0.09; raw_detections 2->3
+SITE-052,SP09,0.085228,misleading (observation change),canopy -0.45; effort -0.09; det_prob_p11 -0.04
+SITE-052,SP10,0.999378,likely real loss,canopy -0.45; effort -0.09; raw_detections 6->0
+SITE-053,SP01,0.010602,uncertain,effort -0.09; raw_detections 0->1
+SITE-053,SP02,0.117319,misleading (observation change),effort -0.09; det_prob_p11 -0.02
+SITE-053,SP03,0.0256,uncertain,effort -0.09
+SITE-053,SP04,0.060818,misleading (observation change),effort -0.09; raw_detections 2->1
+SITE-053,SP05,0.009568,misleading (observation change),effort -0.09; raw_detections 1->0
+SITE-053,SP06,0.142257,misleading (observation change),effort -0.09; det_prob_p11 -0.02; raw_detections 3->2
+SITE-053,SP07,0.005087,uncertain,effort -0.09; raw_detections 0->2
+SITE-053,SP08,0.087366,misleading (observation change),effort -0.09; det_prob_p11 -0.02
+SITE-053,SP09,0.004381,uncertain,effort -0.09; raw_detections 0->1
+SITE-053,SP10,0.445551,uncertain,effort -0.09; raw_detections 6->0
+SITE-054,SP01,0.494997,uncertain,effort -0.19; det_prob_p11 -0.08; raw_detections 2->1
+SITE-054,SP02,0.0029,misleading (observation change),effort -0.19; det_prob_p11 -0.05
+SITE-054,SP03,0.341321,misleading (observation change),effort -0.19; det_prob_p11 -0.09; raw_detections 2->1
+SITE-054,SP04,0.414526,uncertain,effort -0.19; det_prob_p11 -0.08; raw_detections 2->0
+SITE-054,SP05,2e-06,misleading (observation change),effort -0.19; det_prob_p11 -0.11; raw_detections 0->5
+SITE-054,SP06,0.002197,misleading (observation change),effort -0.19; det_prob_p11 -0.06; raw_detections 3->4
+SITE-054,SP07,0.003792,misleading (observation change),effort -0.19; det_prob_p11 -0.09; raw_detections 0->1
+SITE-054,SP08,0.00045,misleading (observation change),effort -0.19; det_prob_p11 -0.05; raw_detections 6->3
+SITE-054,SP09,0.071142,misleading (observation change),effort -0.19; det_prob_p11 -0.09; raw_detections 1->0
+SITE-054,SP10,4.1e-05,misleading (observation change),effort -0.19; det_prob_p11 -0.08; raw_detections 4->5
+SITE-055,SP01,0.818152,likely real loss,canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP02,0.012438,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP03,0.815615,likely real loss,canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP04,0.00373,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP05,0.000205,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP06,0.001052,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP07,0.002172,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP08,0.265106,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP09,0.001429,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-055,SP10,0.08684,misleading (observation change),canopy -0.18; disturbance +0.28; effort -0.36
+SITE-056,SP01,0.145121,uncertain,det_prob_p11 +0.05; raw_detections 1->2
+SITE-056,SP02,0.03067,uncertain,det_prob_p11 +0.02
+SITE-056,SP03,0.192411,uncertain,det_prob_p11 +0.07; raw_detections 1->3
+SITE-056,SP04,0.124606,uncertain,det_prob_p11 +0.05; raw_detections 1->2
+SITE-056,SP05,0.001708,uncertain,det_prob_p11 +0.07; raw_detections 0->2
+SITE-056,SP06,0.000574,uncertain,det_prob_p11 +0.03; raw_detections 0->4
+SITE-056,SP07,0.014168,uncertain,det_prob_p11 +0.04
+SITE-056,SP08,0.000963,uncertain,raw_detections 1->3
+SITE-056,SP09,0.000914,uncertain,det_prob_p11 +0.07; raw_detections 2->4
+SITE-056,SP10,0.001161,uncertain,det_prob_p11 +0.05
+SITE-057,SP01,0.019022,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.32
+SITE-057,SP02,0.252831,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP03,0.023156,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP04,0.016428,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP05,0.001139,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP06,0.478809,uncertain,canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP07,0.002195,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP08,0.067002,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP09,0.000928,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-057,SP10,0.039389,misleading (observation change),canopy -0.12; disturbance +0.22; effort -0.33
+SITE-058,SP01,0.006774,misleading (observation change),canopy +0.06; effort -0.18; det_prob_p11 -0.03
+SITE-058,SP02,0.000897,misleading (observation change),canopy +0.06; effort -0.18
+SITE-058,SP03,0.193684,misleading (observation change),canopy +0.06; effort -0.18; det_prob_p11 -0.03
+SITE-058,SP04,0.174385,misleading (observation change),canopy +0.06; effort -0.18; det_prob_p11 -0.03
+SITE-058,SP05,0.0005,misleading (observation change),canopy +0.06; effort -0.18; det_prob_p11 -0.03
+SITE-058,SP06,0.022511,misleading (observation change),canopy +0.06; effort -0.18; raw_detections 1->3
+SITE-058,SP07,0.040301,misleading (observation change),canopy +0.06; effort -0.18; det_prob_p11 -0.03
+SITE-058,SP08,0.000619,misleading (observation change),canopy +0.06; effort -0.18; raw_detections 4->3
+SITE-058,SP09,0.00252,misleading (observation change),canopy +0.06; effort -0.18; det_prob_p11 -0.03
+SITE-058,SP10,8e-06,misleading (observation change),canopy +0.06; effort -0.18; raw_detections 3->7
+SITE-059,SP01,0.85908,likely real loss,effort -0.40; det_prob_p11 -0.10; raw_detections 3->0
+SITE-059,SP02,0.313742,misleading (observation change),effort -0.40; det_prob_p11 -0.13; raw_detections 5->0
+SITE-059,SP03,0.132864,misleading (observation change),effort -0.40; det_prob_p11 -0.09; raw_detections 2->1
+SITE-059,SP04,0.351394,uncertain,effort -0.40; det_prob_p11 -0.09; raw_detections 5->0
+SITE-059,SP05,0.000875,misleading (observation change),effort -0.40; det_prob_p11 -0.13
+SITE-059,SP06,0.210802,misleading (observation change),effort -0.40; det_prob_p11 -0.16; raw_detections 2->1
+SITE-059,SP07,0.010908,misleading (observation change),effort -0.40; det_prob_p11 -0.11; raw_detections 0->1
+SITE-059,SP08,0.033098,misleading (observation change),effort -0.40; det_prob_p11 -0.13; raw_detections 2->1
+SITE-059,SP09,0.05125,misleading (observation change),effort -0.39; det_prob_p11 -0.09; raw_detections 2->1
+SITE-059,SP10,0.31748,misleading (observation change),effort -0.40; det_prob_p11 -0.15; raw_detections 3->0
+SITE-060,SP01,0.025575,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.30
+SITE-060,SP02,0.00923,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP03,0.051866,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP04,0.199303,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP05,0.003321,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP06,0.282577,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP07,0.078457,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP08,0.072197,misleading (observation change),canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP09,0.64658,likely real loss,canopy -0.30; disturbance +0.14; effort -0.32
+SITE-060,SP10,0.784653,likely real loss,canopy -0.30; disturbance +0.14; effort -0.32
+SITE-061,SP01,0.981437,likely real loss,canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP02,0.998025,likely real loss,canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP03,0.99362,likely real loss,canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP04,0.022236,misleading (observation change),canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP05,0.021246,misleading (observation change),canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP06,0.00203,misleading (observation change),canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP07,0.993391,likely real loss,canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP08,0.008352,misleading (observation change),canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP09,0.35236,uncertain,canopy -0.69; disturbance +0.18; effort -0.16
+SITE-061,SP10,0.00164,misleading (observation change),canopy -0.69; disturbance +0.18; effort -0.15
+SITE-062,SP01,0.105685,misleading (observation change),canopy -0.06; effort -0.37; det_prob_p11 -0.12
+SITE-062,SP02,0.069737,misleading (observation change),canopy -0.06; effort -0.37; det_prob_p11 -0.14
+SITE-062,SP03,0.344008,misleading (observation change),canopy -0.06; effort -0.37; det_prob_p11 -0.11
+SITE-062,SP04,0.052261,misleading (observation change),canopy -0.06; effort -0.37; det_prob_p11 -0.10
+SITE-062,SP05,0.918786,likely real loss,canopy -0.06; effort -0.37; det_prob_p11 -0.15
+SITE-062,SP06,0.393738,uncertain,canopy -0.06; effort -0.37; det_prob_p11 -0.16
+SITE-062,SP07,0.923398,likely real loss,canopy -0.06; effort -0.37; det_prob_p11 -0.13
+SITE-062,SP08,9.3e-05,misleading (observation change),canopy -0.06; effort -0.37; det_prob_p11 -0.14
+SITE-062,SP09,0.004606,misleading (observation change),canopy -0.06; effort -0.36; det_prob_p11 -0.09
+SITE-062,SP10,0.020778,misleading (observation change),canopy -0.06; effort -0.37; det_prob_p11 -0.17
+SITE-063,SP01,0.909099,likely real loss,canopy -0.12; effort -0.12; det_prob_p11 -0.09
+SITE-063,SP02,0.318397,misleading (observation change),canopy -0.12; effort -0.16; det_prob_p11 -0.02
+SITE-063,SP03,0.765874,likely real loss,canopy -0.12; effort -0.12; det_prob_p11 -0.11
+SITE-063,SP04,0.009693,misleading (observation change),canopy -0.12; effort -0.12; det_prob_p11 -0.08
+SITE-063,SP05,0.883229,likely real loss,canopy -0.12; effort -0.12; det_prob_p11 -0.11
+SITE-063,SP06,0.002114,misleading (observation change),canopy -0.12; effort -0.12; raw_detections 2->5
+SITE-063,SP07,0.124565,misleading (observation change),canopy -0.12; effort -0.12; det_prob_p11 -0.09
+SITE-063,SP08,0.000113,uncertain,canopy -0.12; effort -0.08; det_prob_p11 +0.02
+SITE-063,SP09,0.006261,misleading (observation change),canopy -0.12; effort -0.12; det_prob_p11 -0.12
+SITE-063,SP10,0.003442,misleading (observation change),canopy -0.12; effort -0.12; det_prob_p11 -0.04
+SITE-064,SP01,0.046351,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.08
+SITE-064,SP02,0.078282,misleading (observation change),disturbance +0.21; effort -0.32; det_prob_p11 -0.12
+SITE-064,SP03,0.037085,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.06
+SITE-064,SP04,0.009521,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.06
+SITE-064,SP05,0.003099,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.11
+SITE-064,SP06,0.000605,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.15
+SITE-064,SP07,0.452008,uncertain,disturbance +0.21; effort -0.31; det_prob_p11 -0.09
+SITE-064,SP08,0.005367,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.12
+SITE-064,SP09,0.005971,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.06
+SITE-064,SP10,0.097144,misleading (observation change),disturbance +0.21; effort -0.31; det_prob_p11 -0.15
+SITE-065,SP01,0.140574,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.03
+SITE-065,SP02,0.038038,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.03
+SITE-065,SP03,0.065763,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.03
+SITE-065,SP04,0.000741,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.03
+SITE-065,SP05,0.000972,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.04
+SITE-065,SP06,0.740411,likely real loss,disturbance +0.06; effort -0.10; det_prob_p11 +0.03
+SITE-065,SP07,0.906028,likely real loss,disturbance +0.06; effort -0.10; det_prob_p11 +0.04
+SITE-065,SP08,0.043003,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.03
+SITE-065,SP09,2.3e-05,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.03
+SITE-065,SP10,1.1e-05,misleading (observation change),disturbance +0.06; effort -0.10; det_prob_p11 +0.04
+SITE-066,SP01,0.791265,likely real loss,disturbance +0.07; effort -0.08; det_prob_p11 -0.05
+SITE-066,SP02,0.002908,misleading (observation change),disturbance +0.07; effort -0.09; det_prob_p11 -0.07
+SITE-066,SP03,0.02136,misleading (observation change),disturbance +0.07; effort -0.06; det_prob_p11 -0.03
+SITE-066,SP04,0.005636,misleading (observation change),disturbance +0.07; effort -0.08; det_prob_p11 -0.05
+SITE-066,SP05,0.007292,misleading (observation change),disturbance +0.07; effort -0.08; det_prob_p11 -0.06
+SITE-066,SP06,0.073993,misleading (observation change),disturbance +0.07; effort -0.08; det_prob_p11 -0.08
+SITE-066,SP07,0.084931,misleading (observation change),disturbance +0.07; effort -0.07; det_prob_p11 -0.06
+SITE-066,SP08,0.007883,misleading (observation change),disturbance +0.07; effort -0.08; det_prob_p11 -0.07
+SITE-066,SP09,0.00337,misleading (observation change),disturbance +0.07; effort -0.08; det_prob_p11 -0.04
+SITE-066,SP10,0.009262,misleading (observation change),disturbance +0.07; effort -0.08; det_prob_p11 -0.07
+SITE-067,SP01,0.843344,likely real loss,det_prob_p11 +0.05; raw_detections 2->0
+SITE-067,SP02,0.624992,likely real loss,det_prob_p11 +0.03; raw_detections 3->2
+SITE-067,SP03,0.004453,uncertain,det_prob_p11 +0.05; raw_detections 3->5
+SITE-067,SP04,0.051067,misleading (observation change),det_prob_p11 +0.05; raw_detections 5->4
+SITE-067,SP05,0.998271,likely real loss,det_prob_p11 +0.06; raw_detections 4->0
+SITE-067,SP06,0.001724,uncertain,det_prob_p11 +0.03; raw_detections 0->3
+SITE-067,SP07,0.984222,likely real loss,det_prob_p11 +0.05; raw_detections 4->0
+SITE-067,SP08,0.000593,uncertain,det_prob_p11 +0.03; raw_detections 2->3
+SITE-067,SP09,1.9e-05,uncertain,det_prob_p11 +0.05; raw_detections 0->4
+SITE-067,SP10,1e-06,uncertain,det_prob_p11 +0.04; raw_detections 0->7
+SITE-068,SP01,0.677361,likely real loss,canopy -0.07; det_prob_p11 +0.05
+SITE-068,SP02,0.000124,uncertain,canopy -0.07; det_prob_p11 +0.03; raw_detections 6->7
+SITE-068,SP03,0.029883,uncertain,canopy -0.07; det_prob_p11 +0.05
+SITE-068,SP04,0.025319,misleading (observation change),canopy -0.07; det_prob_p11 +0.05; raw_detections 4->3
+SITE-068,SP05,0.020929,misleading (observation change),canopy -0.07; det_prob_p11 +0.06; raw_detections 1->0
+SITE-068,SP06,0.000167,uncertain,canopy -0.07; det_prob_p11 +0.04; raw_detections 2->5
+SITE-068,SP07,0.829145,likely real loss,canopy -0.07; det_prob_p11 +0.05; raw_detections 3->1
+SITE-068,SP08,0.318563,uncertain,canopy -0.07; det_prob_p11 +0.03
+SITE-068,SP09,0.28032,uncertain,canopy -0.07; det_prob_p11 +0.05
+SITE-068,SP10,0.009961,uncertain,canopy -0.07; det_prob_p11 +0.05; raw_detections 1->3
+SITE-069,SP01,0.022531,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.05
+SITE-069,SP02,0.020995,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.03
+SITE-069,SP03,0.367679,uncertain,disturbance -0.08; effort -0.13; det_prob_p11 -0.05
+SITE-069,SP04,0.048835,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.04
+SITE-069,SP05,0.000543,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.06
+SITE-069,SP06,0.002313,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.04
+SITE-069,SP07,0.071686,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.05
+SITE-069,SP08,0.000941,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.03
+SITE-069,SP09,0.004535,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.04
+SITE-069,SP10,0.012283,misleading (observation change),disturbance -0.08; effort -0.13; det_prob_p11 -0.05
+SITE-070,SP01,0.03126,misleading (observation change),effort -0.10; raw_detections 0->1
+SITE-070,SP02,0.005456,misleading (observation change),effort -0.10; det_prob_p11 +0.02; raw_detections 0->3
+SITE-070,SP03,0.024293,misleading (observation change),effort -0.10; raw_detections 0->1
+SITE-070,SP04,0.01565,misleading (observation change),effort -0.10
+SITE-070,SP05,0.020834,misleading (observation change),effort -0.10; det_prob_p11 -0.02; raw_detections 1->0
+SITE-070,SP06,0.000232,misleading (observation change),effort -0.08; det_prob_p11 +0.04; raw_detections 5->3
+SITE-070,SP07,0.060668,misleading (observation change),effort -0.10; raw_detections 0->1
+SITE-070,SP08,0.202666,misleading (observation change),effort -0.10; det_prob_p11 +0.03; raw_detections 1->0
+SITE-070,SP09,0.330872,misleading (observation change),effort -0.10; det_prob_p11 -0.02; raw_detections 2->0
+SITE-070,SP10,0.007034,misleading (observation change),effort -0.10; raw_detections 1->0
+SITE-071,SP01,0.008013,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP02,0.001753,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP03,0.657132,likely real loss,canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP04,0.007637,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP05,0.871167,likely real loss,canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP06,0.160125,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP07,0.011005,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP08,0.113569,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP09,0.002539,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-071,SP10,0.117657,misleading (observation change),canopy -0.23; disturbance +0.16; effort -0.33
+SITE-072,SP01,0.78669,likely real loss,canopy -0.09; disturbance +0.13; det_prob_p11 +0.05
+SITE-072,SP02,0.185425,misleading (observation change),canopy -0.09; disturbance +0.13; det_prob_p11 +0.05
+SITE-072,SP03,0.095867,uncertain,canopy -0.09; disturbance +0.13; det_prob_p11 +0.05
+SITE-072,SP04,0.442805,uncertain,canopy -0.09; disturbance +0.13; det_prob_p11 +0.04
+SITE-072,SP05,0.986878,likely real loss,canopy -0.09; disturbance +0.13; det_prob_p11 +0.06
+SITE-072,SP06,0.000172,uncertain,canopy -0.09; disturbance +0.13; det_prob_p11 +0.06
+SITE-072,SP07,0.130334,uncertain,canopy -0.09; disturbance +0.13; det_prob_p11 +0.05
+SITE-072,SP08,0.005508,misleading (observation change),canopy -0.09; disturbance +0.13; det_prob_p11 +0.05
+SITE-072,SP09,0.953608,likely real loss,canopy -0.09; disturbance +0.13; det_prob_p11 +0.05
+SITE-072,SP10,0.050873,misleading (observation change),canopy -0.09; disturbance +0.13; det_prob_p11 +0.06
+SITE-073,SP01,0.994262,likely real loss,canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP02,0.161423,misleading (observation change),canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP03,0.973493,likely real loss,canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP04,0.475639,uncertain,canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP05,0.002332,misleading (observation change),canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP06,0.021025,misleading (observation change),canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP07,0.073547,misleading (observation change),canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP08,0.050794,misleading (observation change),canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP09,0.995306,likely real loss,canopy -0.24; disturbance +0.20; effort -0.12
+SITE-073,SP10,0.004426,misleading (observation change),canopy -0.24; disturbance +0.20; effort -0.12
+SITE-074,SP01,0.997105,likely real loss,canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP02,7.3e-05,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP03,0.056259,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP04,0.005883,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.17
+SITE-074,SP05,0.124274,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP06,0.795903,likely real loss,canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP07,0.02085,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP08,7.6e-05,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP09,0.010845,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.18
+SITE-074,SP10,0.003326,misleading (observation change),canopy -0.54; disturbance +0.11; effort -0.18
+SITE-075,SP01,0.004226,uncertain,raw_detections 0->2
+SITE-075,SP02,0.555986,uncertain,det_prob_p11 -0.02; raw_detections 2->1
+SITE-075,SP03,0.126768,misleading (observation change),raw_detections 4->2
+SITE-075,SP04,0.147178,misleading (observation change),raw_detections 3->1
+SITE-075,SP05,0.011125,uncertain,raw_detections 1->3
+SITE-075,SP06,0.07505,misleading (observation change),det_prob_p11 -0.03; raw_detections 4->3
+SITE-075,SP07,0.004602,uncertain,raw_detections 0->1
+SITE-075,SP08,0.001591,misleading (observation change),det_prob_p11 -0.02; raw_detections 3->2
+SITE-075,SP09,0.053806,misleading (observation change),raw_detections 1->0
+SITE-075,SP10,0.011886,misleading (observation change),det_prob_p11 -0.03; raw_detections 1->2
+SITE-076,SP01,0.825055,likely real loss,canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP02,0.540104,uncertain,canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP03,0.040691,misleading (observation change),canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP04,0.004294,misleading (observation change),canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP05,0.011298,misleading (observation change),canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP06,0.208198,misleading (observation change),canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP07,0.944938,likely real loss,canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP08,0.012414,misleading (observation change),canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP09,0.001709,misleading (observation change),canopy -0.24; disturbance +0.28; effort -0.37
+SITE-076,SP10,0.000467,misleading (observation change),canopy -0.24; disturbance +0.28; effort -0.37
+SITE-077,SP01,0.012764,misleading (observation change),effort -0.27; det_prob_p11 -0.07
+SITE-077,SP02,0.346371,misleading (observation change),effort -0.27; det_prob_p11 -0.09; raw_detections 2->1
+SITE-077,SP03,0.008539,misleading (observation change),effort -0.27; det_prob_p11 -0.06; raw_detections 1->2
+SITE-077,SP04,0.006173,misleading (observation change),effort -0.27; det_prob_p11 -0.06
+SITE-077,SP05,0.001348,misleading (observation change),effort -0.27; det_prob_p11 -0.10
+SITE-077,SP06,0.000348,misleading (observation change),effort -0.27; det_prob_p11 -0.11; raw_detections 2->4
+SITE-077,SP07,0.001197,misleading (observation change),effort -0.27; det_prob_p11 -0.08; raw_detections 0->2
+SITE-077,SP08,0.10255,misleading (observation change),effort -0.27; det_prob_p11 -0.09; raw_detections 1->0
+SITE-077,SP09,0.000278,misleading (observation change),effort -0.27; det_prob_p11 -0.06; raw_detections 0->2
+SITE-077,SP10,0.712833,likely real loss,effort -0.27; det_prob_p11 -0.11; raw_detections 5->0
+SITE-078,SP01,0.979926,likely real loss,canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP02,0.781865,likely real loss,canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP03,0.023563,misleading (observation change),canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP04,0.008168,misleading (observation change),canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP05,0.019805,misleading (observation change),canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP06,0.006221,misleading (observation change),canopy -0.20; disturbance +0.22; effort -0.36
+SITE-078,SP07,0.068973,misleading (observation change),canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP08,0.00043,misleading (observation change),canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP09,0.990213,likely real loss,canopy -0.20; disturbance +0.22; effort -0.37
+SITE-078,SP10,0.00204,misleading (observation change),canopy -0.20; disturbance +0.22; effort -0.37
+SITE-079,SP01,0.306443,uncertain,canopy -0.06; effort -0.09; raw_detections 1->3
+SITE-079,SP02,0.008444,uncertain,canopy -0.06; effort -0.09
+SITE-079,SP03,0.041158,uncertain,canopy -0.06; effort -0.09; raw_detections 3->5
+SITE-079,SP04,0.048136,misleading (observation change),canopy -0.06; effort -0.09; raw_detections 5->3
+SITE-079,SP05,0.00235,uncertain,canopy -0.06; effort -0.09; raw_detections 1->5
+SITE-079,SP06,0.434566,uncertain,canopy -0.06; effort -0.09; raw_detections 3->1
+SITE-079,SP07,0.745729,likely real loss,canopy -0.06; effort -0.09; raw_detections 2->0
+SITE-079,SP08,0.001122,uncertain,canopy -0.06; effort -0.09
+SITE-079,SP09,0.009939,misleading (observation change),canopy -0.06; effort -0.09; raw_detections 4->3
+SITE-079,SP10,0.000725,misleading (observation change),canopy -0.06; effort -0.09; raw_detections 6->4
+SITE-080,SP01,0.038911,misleading (observation change),canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP02,0.000155,uncertain,canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP03,0.218895,misleading (observation change),canopy -0.06; disturbance +0.08; det_prob_p11 -0.03
+SITE-080,SP04,0.099926,misleading (observation change),canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP05,0.000916,misleading (observation change),canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP06,0.001795,misleading (observation change),canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP07,0.096497,misleading (observation change),canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP08,0.025851,misleading (observation change),canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP09,0.030587,misleading (observation change),canopy -0.06; disturbance +0.08; effort -0.06
+SITE-080,SP10,0.539689,uncertain,canopy -0.06; disturbance +0.08; effort -0.10
+SITE-081,SP01,0.009408,uncertain,det_prob_p11 +0.04
+SITE-081,SP02,0.113375,uncertain,det_prob_p11 +0.02
+SITE-081,SP03,0.520214,uncertain,det_prob_p11 +0.04
+SITE-081,SP04,0.005409,uncertain,det_prob_p11 +0.04; raw_detections 0->1
+SITE-081,SP05,0.000925,uncertain,det_prob_p11 +0.05; raw_detections 0->1
+SITE-081,SP06,0.003167,uncertain,det_prob_p11 +0.03; raw_detections 0->1
+SITE-081,SP07,0.990497,likely real loss,det_prob_p11 +0.04; raw_detections 7->0
+SITE-081,SP08,0.0,uncertain,det_prob_p11 +0.02; raw_detections 4->7
+SITE-081,SP09,0.003723,uncertain,det_prob_p11 +0.05; raw_detections 0->1
+SITE-081,SP10,0.000606,uncertain,det_prob_p11 +0.04; raw_detections 0->5
+SITE-082,SP01,0.607383,likely real loss,disturbance +0.36; effort -0.17; det_prob_p11 -0.10
+SITE-082,SP02,0.001305,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.05
+SITE-082,SP03,0.563058,likely real loss,disturbance +0.36; effort -0.17; det_prob_p11 -0.11
+SITE-082,SP04,0.151266,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.09
+SITE-082,SP05,0.00177,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.14
+SITE-082,SP06,0.159977,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.07
+SITE-082,SP07,0.013022,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.11
+SITE-082,SP08,0.009279,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.05
+SITE-082,SP09,0.10387,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.11
+SITE-082,SP10,0.000159,misleading (observation change),disturbance +0.36; effort -0.17; det_prob_p11 -0.09
+SITE-083,SP01,0.020275,misleading (observation change),canopy -0.13; effort -0.10
+SITE-083,SP02,0.012757,misleading (observation change),canopy -0.13; effort -0.10; det_prob_p11 +0.04
+SITE-083,SP03,0.026108,misleading (observation change),canopy -0.13; effort -0.10; raw_detections 0->1
+SITE-083,SP04,0.005273,misleading (observation change),canopy -0.13; effort -0.10; raw_detections 0->3
+SITE-083,SP05,0.01474,misleading (observation change),canopy -0.13; effort -0.10; raw_detections 1->2
+SITE-083,SP06,0.038949,misleading (observation change),canopy -0.13; effort -0.10; det_prob_p11 +0.05
+SITE-083,SP07,0.041109,misleading (observation change),canopy -0.13; effort -0.10; raw_detections 0->1
+SITE-083,SP08,0.00663,misleading (observation change),canopy -0.13; effort -0.10; det_prob_p11 +0.04
+SITE-083,SP09,0.005017,misleading (observation change),canopy -0.13; effort -0.10; raw_detections 0->1
+SITE-083,SP10,0.000571,misleading (observation change),canopy -0.13; effort -0.10; det_prob_p11 +0.04
+SITE-084,SP01,0.902574,likely real loss,canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP02,0.257569,misleading (observation change),canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP03,0.185125,misleading (observation change),canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP04,0.1699,misleading (observation change),canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP05,0.819988,likely real loss,canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP06,0.878391,likely real loss,canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP07,0.0526,misleading (observation change),canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP08,0.037333,misleading (observation change),canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP09,0.012746,misleading (observation change),canopy -0.26; disturbance +0.52; effort -0.16
+SITE-084,SP10,0.017051,misleading (observation change),canopy -0.26; disturbance +0.52; effort -0.16
+SITE-085,SP01,0.094306,misleading (observation change),canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP02,0.005543,uncertain,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP03,0.903978,likely real loss,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP04,0.001596,uncertain,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP05,0.000807,uncertain,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP06,0.75949,likely real loss,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP07,0.040514,uncertain,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP08,0.030864,misleading (observation change),canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP09,0.049267,uncertain,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-085,SP10,0.000583,uncertain,canopy -0.15; disturbance +0.21; effort -0.06
+SITE-086,SP01,0.721254,likely real loss,canopy -0.10; disturbance -0.16; raw_detections 3->2
+SITE-086,SP02,0.317317,misleading (observation change),canopy -0.10; disturbance -0.16; det_prob_p11 -0.04
+SITE-086,SP03,0.227716,uncertain,canopy -0.10; disturbance -0.16; raw_detections 1->2
+SITE-086,SP04,0.017989,uncertain,canopy -0.10; disturbance -0.16; raw_detections 1->2
+SITE-086,SP05,0.91683,likely real loss,canopy -0.10; disturbance -0.16; raw_detections 7->1
+SITE-086,SP06,0.282493,misleading (observation change),canopy -0.10; disturbance -0.16; det_prob_p11 -0.05
+SITE-086,SP07,0.005955,uncertain,canopy -0.10; disturbance -0.16
+SITE-086,SP08,0.004577,misleading (observation change),canopy -0.10; disturbance -0.16; det_prob_p11 -0.05
+SITE-086,SP09,0.003624,uncertain,canopy -0.10; disturbance -0.16; raw_detections 0->1
+SITE-086,SP10,0.239227,misleading (observation change),canopy -0.10; disturbance -0.16; det_prob_p11 -0.04
+SITE-087,SP01,0.192318,uncertain,disturbance -0.05; effort -0.06
+SITE-087,SP02,0.106265,uncertain,disturbance -0.05; effort -0.06
+SITE-087,SP03,0.159526,misleading (observation change),disturbance -0.05; effort -0.06; raw_detections 2->1
+SITE-087,SP04,0.268709,misleading (observation change),disturbance -0.05; effort -0.06; raw_detections 4->0
+SITE-087,SP05,0.000241,uncertain,disturbance -0.05; effort -0.06; raw_detections 1->6
+SITE-087,SP06,0.035886,uncertain,disturbance -0.05; effort -0.06
+SITE-087,SP07,0.020739,uncertain,disturbance -0.05; effort -0.06; raw_detections 0->2
+SITE-087,SP08,0.000553,uncertain,disturbance -0.05; effort -0.06; raw_detections 2->4
+SITE-087,SP09,0.520415,uncertain,disturbance -0.05; effort -0.06; raw_detections 4->2
+SITE-087,SP10,0.172971,misleading (observation change),disturbance -0.05; effort -0.06; raw_detections 2->1
+SITE-088,SP01,0.016784,misleading (observation change),canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP02,0.034756,misleading (observation change),canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP03,0.993454,likely real loss,canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP04,0.01458,misleading (observation change),canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP05,0.000678,misleading (observation change),canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP06,0.000875,misleading (observation change),canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP07,8e-06,misleading (observation change),canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP08,0.614829,likely real loss,canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP09,0.439484,uncertain,canopy -0.06; disturbance +0.06; effort -0.12
+SITE-088,SP10,0.00667,misleading (observation change),canopy -0.06; disturbance +0.06; effort -0.12
+SITE-089,SP01,0.076459,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.11
+SITE-089,SP02,0.030724,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.11
+SITE-089,SP03,0.17638,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.11
+SITE-089,SP04,0.010116,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.10
+SITE-089,SP05,0.004583,misleading (observation change),disturbance -0.09; effort -0.39; det_prob_p11 -0.16
+SITE-089,SP06,0.010839,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.14
+SITE-089,SP07,0.006167,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.12
+SITE-089,SP08,0.004999,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.11
+SITE-089,SP09,0.01012,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.11
+SITE-089,SP10,0.000796,misleading (observation change),disturbance -0.09; effort -0.36; det_prob_p11 -0.15
+SITE-090,SP01,0.003477,uncertain,disturbance -0.12; det_prob_p11 +0.06; raw_detections 0->3
+SITE-090,SP02,0.1401,misleading (observation change),disturbance -0.12; det_prob_p11 +0.04; raw_detections 2->1
+SITE-090,SP03,0.005422,uncertain,disturbance -0.12; det_prob_p11 +0.07; raw_detections 0->1
+SITE-090,SP04,0.002744,uncertain,disturbance -0.12; det_prob_p11 +0.06; raw_detections 1->3
+SITE-090,SP05,0.000298,uncertain,disturbance -0.12; det_prob_p11 +0.07; raw_detections 0->1
+SITE-090,SP06,0.003763,misleading (observation change),disturbance -0.12; det_prob_p11 +0.05; raw_detections 7->3
+SITE-090,SP07,0.006458,misleading (observation change),disturbance -0.12; det_prob_p11 +0.07; raw_detections 1->0
+SITE-090,SP08,0.001678,uncertain,disturbance -0.12; det_prob_p11 +0.04
+SITE-090,SP09,0.000962,uncertain,disturbance -0.12; det_prob_p11 +0.07; raw_detections 0->1
+SITE-090,SP10,0.000803,uncertain,disturbance -0.12; det_prob_p11 +0.06; raw_detections 0->3
+SITE-091,SP01,0.035307,misleading (observation change),disturbance +0.10; effort -0.37; det_prob_p11 -0.15
+SITE-091,SP02,0.740132,likely real loss,disturbance +0.10; effort -0.37; det_prob_p11 -0.16
+SITE-091,SP03,0.119958,misleading (observation change),disturbance +0.10; effort -0.37; det_prob_p11 -0.14
+SITE-091,SP04,0.004183,misleading (observation change),disturbance +0.10; effort -0.37; det_prob_p11 -0.13
+SITE-091,SP05,0.007934,misleading (observation change),disturbance +0.10; effort -0.37; det_prob_p11 -0.20
+SITE-091,SP06,0.056282,misleading (observation change),disturbance +0.10; effort -0.37; det_prob_p11 -0.19
+SITE-091,SP07,0.923956,likely real loss,disturbance +0.10; effort -0.37; det_prob_p11 -0.17
+SITE-091,SP08,0.872402,likely real loss,disturbance +0.10; effort -0.39; det_prob_p11 -0.15
+SITE-091,SP09,0.001991,misleading (observation change),disturbance +0.10; effort -0.37; det_prob_p11 -0.14
+SITE-091,SP10,0.001356,misleading (observation change),disturbance +0.10; effort -0.37; det_prob_p11 -0.21
+SITE-092,SP01,0.535861,uncertain,canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP02,0.695999,likely real loss,canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP03,0.89736,likely real loss,canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP04,0.357344,uncertain,canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP05,0.779868,likely real loss,canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP06,0.776679,likely real loss,canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP07,0.416682,uncertain,canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP08,0.051425,misleading (observation change),canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP09,0.009838,misleading (observation change),canopy -0.30; disturbance +0.21; effort -0.18
+SITE-092,SP10,0.000378,misleading (observation change),canopy -0.30; disturbance +0.21; effort -0.18
+SITE-093,SP01,0.937291,likely real loss,canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP02,0.008579,misleading (observation change),canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP03,0.031552,misleading (observation change),canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP04,0.013169,misleading (observation change),canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP05,0.985689,likely real loss,canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP06,0.286508,misleading (observation change),canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP07,0.954487,likely real loss,canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP08,0.433591,uncertain,canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP09,0.440133,uncertain,canopy -0.27; disturbance +0.44; effort -0.28
+SITE-093,SP10,0.159261,misleading (observation change),canopy -0.27; disturbance +0.44; effort -0.28
+SITE-094,SP01,0.670172,likely real loss,effort -0.05; det_prob_p11 -0.05; raw_detections 2->0
+SITE-094,SP02,0.066197,misleading (observation change),effort -0.05; raw_detections 3->1
+SITE-094,SP03,0.966878,likely real loss,effort -0.05; det_prob_p11 -0.05; raw_detections 4->0
+SITE-094,SP04,0.001827,misleading (observation change),effort -0.05; det_prob_p11 -0.04
+SITE-094,SP05,0.000364,misleading (observation change),effort -0.05; det_prob_p11 -0.07; raw_detections 0->1
+SITE-094,SP06,0.026814,misleading (observation change),effort -0.05; det_prob_p11 -0.03; raw_detections 0->2
+SITE-094,SP07,0.00177,misleading (observation change),effort -0.05; det_prob_p11 -0.05; raw_detections 0->1
+SITE-094,SP08,0.07513,misleading (observation change),effort -0.05; raw_detections 6->2
+SITE-094,SP09,0.011617,misleading (observation change),effort -0.09; det_prob_p11 -0.07; raw_detections 0->1
+SITE-094,SP10,0.000211,misleading (observation change),effort -0.05; det_prob_p11 -0.04
+SITE-095,SP01,0.014405,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-095,SP02,0.023662,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-095,SP03,0.830938,likely real loss,canopy -0.09; disturbance +0.11; effort -0.34
+SITE-095,SP04,0.014995,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-095,SP05,0.042005,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.37
+SITE-095,SP06,0.13716,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-095,SP07,0.25698,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-095,SP08,0.033069,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-095,SP09,0.048584,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-095,SP10,0.005618,misleading (observation change),canopy -0.09; disturbance +0.11; effort -0.35
+SITE-096,SP01,0.099429,misleading (observation change),canopy -0.07; disturbance -0.12; det_prob_p11 +0.03
+SITE-096,SP02,0.00144,uncertain,canopy -0.07; disturbance -0.12; det_prob_p11 +0.03
+SITE-096,SP03,0.975303,likely real loss,canopy -0.07; disturbance -0.12; det_prob_p11 +0.03
+SITE-096,SP04,0.009771,uncertain,canopy -0.07; disturbance -0.12; det_prob_p11 +0.03
+SITE-096,SP05,0.000403,uncertain,canopy -0.07; disturbance -0.12; det_prob_p11 +0.04
+SITE-096,SP06,0.000172,uncertain,canopy -0.07; disturbance -0.12; det_prob_p11 +0.04
+SITE-096,SP07,0.979777,likely real loss,canopy -0.07; disturbance -0.12; det_prob_p11 +0.04
+SITE-096,SP08,0.001713,uncertain,canopy -0.07; disturbance -0.12; det_prob_p11 +0.03
+SITE-096,SP09,0.058924,uncertain,canopy -0.07; disturbance -0.12; det_prob_p11 +0.04
+SITE-096,SP10,0.00182,misleading (observation change),canopy -0.07; disturbance -0.12; det_prob_p11 +0.03
+SITE-097,SP01,0.02091,uncertain,disturbance -0.12
+SITE-097,SP02,0.017037,uncertain,disturbance -0.12; raw_detections 2->3
+SITE-097,SP03,0.698627,likely real loss,disturbance -0.12; raw_detections 2->1
+SITE-097,SP04,0.003478,uncertain,disturbance -0.12; raw_detections 0->4
+SITE-097,SP05,0.000927,uncertain,disturbance -0.12; raw_detections 0->4
+SITE-097,SP06,0.883594,likely real loss,disturbance -0.12; raw_detections 2->1
+SITE-097,SP07,0.898234,likely real loss,disturbance -0.12; raw_detections 3->1
+SITE-097,SP08,0.0,uncertain,disturbance -0.12; raw_detections 3->7
+SITE-097,SP09,0.029419,uncertain,disturbance -0.12; raw_detections 0->1
+SITE-097,SP10,0.992347,likely real loss,disturbance -0.12; raw_detections 4->1
+SITE-098,SP01,0.042638,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.19
+SITE-098,SP02,0.874146,likely real loss,canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP03,0.231952,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP04,0.006757,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP05,0.019069,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP06,0.978575,likely real loss,canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP07,0.947272,likely real loss,canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP08,0.099681,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP09,0.005311,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.16
+SITE-098,SP10,0.000353,misleading (observation change),canopy -0.27; disturbance +0.35; effort -0.16
+SITE-099,SP01,0.045293,misleading (observation change),effort -0.11
+SITE-099,SP02,0.083666,misleading (observation change),effort -0.13; det_prob_p11 +0.02; raw_detections 4->3
+SITE-099,SP03,0.032109,misleading (observation change),effort -0.13
+SITE-099,SP04,0.022758,misleading (observation change),effort -0.13; raw_detections 0->1
+SITE-099,SP05,0.000623,misleading (observation change),effort -0.13; raw_detections 0->2
+SITE-099,SP06,0.078701,misleading (observation change),effort -0.13; det_prob_p11 +0.02; raw_detections 4->2
+SITE-099,SP07,0.593927,likely real loss,effort -0.13; raw_detections 2->1
+SITE-099,SP08,0.000552,misleading (observation change),effort -0.13; det_prob_p11 +0.02
+SITE-099,SP09,0.006292,misleading (observation change),effort -0.13
+SITE-099,SP10,0.004659,misleading (observation change),effort -0.13
+SITE-100,SP01,0.905833,likely real loss,canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP02,0.379992,uncertain,canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP03,0.32674,misleading (observation change),canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP04,0.408594,uncertain,canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP05,0.001393,misleading (observation change),canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP06,0.811018,likely real loss,canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP07,0.968216,likely real loss,canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP08,0.033832,misleading (observation change),canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP09,0.974673,likely real loss,canopy -0.38; disturbance +0.36; effort -0.25
+SITE-100,SP10,0.00203,misleading (observation change),canopy -0.38; disturbance +0.36; effort -0.25
+SITE-101,SP01,0.103483,misleading (observation change),canopy +0.05; effort -0.35; det_prob_p11 -0.11
+SITE-101,SP02,0.191582,misleading (observation change),canopy +0.05; effort -0.35; det_prob_p11 -0.13
+SITE-101,SP03,0.027366,misleading (observation change),canopy +0.05; effort -0.35; det_prob_p11 -0.10
+SITE-101,SP04,0.057118,misleading (observation change),canopy +0.05; effort -0.34; det_prob_p11 -0.10
+SITE-101,SP05,0.989122,likely real loss,canopy +0.05; effort -0.35; det_prob_p11 -0.14
+SITE-101,SP06,2.1e-05,misleading (observation change),canopy +0.05; effort -0.35; det_prob_p11 -0.15
+SITE-101,SP07,0.02121,misleading (observation change),canopy +0.05; effort -0.35; det_prob_p11 -0.12
+SITE-101,SP08,0.003448,misleading (observation change),canopy +0.05; effort -0.35; det_prob_p11 -0.13
+SITE-101,SP09,0.689024,likely real loss,canopy +0.05; effort -0.35; det_prob_p11 -0.09
+SITE-101,SP10,0.002899,misleading (observation change),canopy +0.05; effort -0.35; det_prob_p11 -0.15
+SITE-102,SP01,0.871011,likely real loss,effort -0.15; det_prob_p11 -0.07; raw_detections 2->1
+SITE-102,SP02,0.052017,misleading (observation change),effort -0.15; det_prob_p11 -0.03; raw_detections 4->1
+SITE-102,SP03,0.024428,misleading (observation change),effort -0.15; det_prob_p11 -0.07
+SITE-102,SP04,0.01156,misleading (observation change),effort -0.15; det_prob_p11 -0.06; raw_detections 0->1
+SITE-102,SP05,0.006041,misleading (observation change),effort -0.15; det_prob_p11 -0.09; raw_detections 0->1
+SITE-102,SP06,0.005019,misleading (observation change),effort -0.15; det_prob_p11 -0.05; raw_detections 5->2
+SITE-102,SP07,0.747316,likely real loss,effort -0.15; det_prob_p11 -0.07; raw_detections 5->1
+SITE-102,SP08,0.373342,uncertain,effort -0.15; det_prob_p11 -0.03; raw_detections 3->0
+SITE-102,SP09,0.003688,misleading (observation change),effort -0.15; det_prob_p11 -0.07; raw_detections 0->2
+SITE-102,SP10,0.001826,misleading (observation change),effort -0.15; det_prob_p11 -0.07; raw_detections 1->2
+SITE-103,SP01,0.032061,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.07
+SITE-103,SP02,0.068033,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.09
+SITE-103,SP03,0.322822,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.06
+SITE-103,SP04,0.100726,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.06
+SITE-103,SP05,0.001051,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.10
+SITE-103,SP06,0.026479,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.12
+SITE-103,SP07,0.277991,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.08
+SITE-103,SP08,0.072558,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.09
+SITE-103,SP09,0.402807,uncertain,disturbance +0.10; effort -0.27; det_prob_p11 -0.06
+SITE-103,SP10,0.215192,misleading (observation change),disturbance +0.10; effort -0.27; det_prob_p11 -0.12
+SITE-104,SP01,0.036571,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.09
+SITE-104,SP02,0.077794,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.12
+SITE-104,SP03,0.418497,uncertain,canopy -0.11; effort -0.40; det_prob_p11 -0.08
+SITE-104,SP04,0.010324,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.08
+SITE-104,SP05,0.862037,likely real loss,canopy -0.11; effort -0.39; det_prob_p11 -0.12
+SITE-104,SP06,0.040897,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.14
+SITE-104,SP07,0.218828,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.10
+SITE-104,SP08,0.004858,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.12
+SITE-104,SP09,0.017481,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.08
+SITE-104,SP10,0.162793,misleading (observation change),canopy -0.11; effort -0.40; det_prob_p11 -0.15
+SITE-105,SP01,0.10057,misleading (observation change),disturbance -0.06; effort -0.16; det_prob_p11 -0.09
+SITE-105,SP02,0.003347,misleading (observation change),disturbance -0.06; effort -0.16; det_prob_p11 -0.07
+SITE-105,SP03,0.218827,misleading (observation change),disturbance -0.06; effort -0.16; det_prob_p11 -0.09
+SITE-105,SP04,0.102772,misleading (observation change),disturbance -0.06; effort -0.16; det_prob_p11 -0.08
+SITE-105,SP05,0.544419,uncertain,disturbance -0.06; effort -0.20; det_prob_p11 -0.15
+SITE-105,SP06,0.013582,misleading (observation change),disturbance -0.06; effort -0.16; det_prob_p11 -0.09
+SITE-105,SP07,0.060696,misleading (observation change),disturbance -0.06; effort -0.16; det_prob_p11 -0.10
+SITE-105,SP08,0.979105,likely real loss,disturbance -0.06; effort -0.16; det_prob_p11 -0.07
+SITE-105,SP09,0.067898,misleading (observation change),disturbance -0.06; effort -0.14; det_prob_p11 -0.08
+SITE-105,SP10,0.000877,misleading (observation change),disturbance -0.06; effort -0.16; det_prob_p11 -0.11
+SITE-106,SP01,0.667267,likely real loss,disturbance +0.06; effort -0.38; det_prob_p11 -0.13
+SITE-106,SP02,0.432321,uncertain,disturbance +0.06; effort -0.38; det_prob_p11 -0.13
+SITE-106,SP03,0.140333,misleading (observation change),disturbance +0.06; effort -0.38; det_prob_p11 -0.12
+SITE-106,SP04,0.009092,misleading (observation change),disturbance +0.06; effort -0.38; det_prob_p11 -0.10
+SITE-106,SP05,0.001901,misleading (observation change),disturbance +0.06; effort -0.38; det_prob_p11 -0.17
+SITE-106,SP06,0.088901,misleading (observation change),disturbance +0.06; effort -0.38; det_prob_p11 -0.16
+SITE-106,SP07,0.633849,likely real loss,disturbance +0.06; effort -0.38; det_prob_p11 -0.14
+SITE-106,SP08,0.218469,misleading (observation change),disturbance +0.06; effort -0.38; det_prob_p11 -0.12
+SITE-106,SP09,0.021272,misleading (observation change),disturbance +0.06; effort -0.38; det_prob_p11 -0.12
+SITE-106,SP10,0.096517,misleading (observation change),disturbance +0.06; effort -0.38; det_prob_p11 -0.17
+SITE-107,SP01,0.693754,likely real loss,disturbance -0.20; effort -0.29; det_prob_p11 -0.09
+SITE-107,SP02,0.135248,misleading (observation change),disturbance -0.20; effort -0.29; det_prob_p11 -0.11
+SITE-107,SP03,0.517595,uncertain,disturbance -0.20; effort -0.29; det_prob_p11 -0.08
+SITE-107,SP04,0.013886,misleading (observation change),disturbance -0.20; effort -0.29; det_prob_p11 -0.08
+SITE-107,SP05,5.9e-05,misleading (observation change),disturbance -0.20; effort -0.29; det_prob_p11 -0.12
+SITE-107,SP06,0.00016,misleading (observation change),disturbance -0.20; effort -0.28; det_prob_p11 -0.13
+SITE-107,SP07,0.001583,misleading (observation change),disturbance -0.20; effort -0.29; det_prob_p11 -0.10
+SITE-107,SP08,0.033688,misleading (observation change),disturbance -0.20; effort -0.29; det_prob_p11 -0.11
+SITE-107,SP09,0.001929,misleading (observation change),disturbance -0.20; effort -0.29; det_prob_p11 -0.08
+SITE-107,SP10,0.06792,misleading (observation change),disturbance -0.20; effort -0.29; det_prob_p11 -0.13
+SITE-108,SP01,0.093332,misleading (observation change),det_prob_p11 -0.04
+SITE-108,SP02,9.2e-05,uncertain,raw_detections 1->4
+SITE-108,SP03,0.062686,misleading (observation change),det_prob_p11 -0.05; raw_detections 1->0
+SITE-108,SP04,0.002038,misleading (observation change),det_prob_p11 -0.03; raw_detections 1->2
+SITE-108,SP05,0.901963,likely real loss,det_prob_p11 -0.05; raw_detections 3->1
+SITE-108,SP06,8.2e-05,misleading (observation change),raw_detections 6->4
+SITE-108,SP07,0.006758,misleading (observation change),det_prob_p11 -0.04; raw_detections 0->1
+SITE-108,SP08,0.000752,uncertain,effort -0.08; raw_detections 0->3
+SITE-108,SP09,0.002899,misleading (observation change),det_prob_p11 -0.06; raw_detections 0->1
+SITE-108,SP10,0.292548,uncertain,"W0_occ=0.39, W3_occ=0.20"
+SITE-109,SP01,0.807527,likely real loss,disturbance -0.12; effort -0.29; det_prob_p11 -0.12
+SITE-109,SP02,0.086994,misleading (observation change),disturbance -0.12; effort -0.29; det_prob_p11 -0.15
+SITE-109,SP03,0.021946,misleading (observation change),disturbance -0.12; effort -0.29; det_prob_p11 -0.10
+SITE-109,SP04,0.003059,misleading (observation change),disturbance -0.12; effort -0.29; det_prob_p11 -0.10
+SITE-109,SP05,0.000494,misleading (observation change),disturbance -0.12; effort -0.29; det_prob_p11 -0.16
+SITE-109,SP06,0.001598,misleading (observation change),disturbance -0.12; effort -0.26; det_prob_p11 -0.18
+SITE-109,SP07,0.767511,likely real loss,disturbance -0.12; effort -0.29; det_prob_p11 -0.13
+SITE-109,SP08,0.077769,misleading (observation change),disturbance -0.12; effort -0.29; det_prob_p11 -0.15
+SITE-109,SP09,0.335534,misleading (observation change),disturbance -0.12; effort -0.29; det_prob_p11 -0.10
+SITE-109,SP10,0.00028,misleading (observation change),disturbance -0.12; effort -0.29; det_prob_p11 -0.19
+SITE-110,SP01,0.234031,misleading (observation change),disturbance -0.05; effort -0.13; det_prob_p11 +0.03
+SITE-110,SP02,0.000508,misleading (observation change),disturbance -0.05; effort -0.13; raw_detections 3->4
+SITE-110,SP03,0.005827,misleading (observation change),disturbance -0.05; effort -0.13; det_prob_p11 +0.04
+SITE-110,SP04,0.008659,misleading (observation change),disturbance -0.05; effort -0.13; det_prob_p11 +0.03
+SITE-110,SP05,0.956878,likely real loss,disturbance -0.05; effort -0.13; det_prob_p11 +0.03
+SITE-110,SP06,0.00021,misleading (observation change),disturbance -0.05; effort -0.13; raw_detections 4->5
+SITE-110,SP07,0.415188,uncertain,disturbance -0.05; effort -0.13; det_prob_p11 +0.03
+SITE-110,SP08,0.067093,misleading (observation change),disturbance -0.05; effort -0.13; raw_detections 4->1
+SITE-110,SP09,0.003198,misleading (observation change),disturbance -0.05; effort -0.13; det_prob_p11 +0.04
+SITE-110,SP10,0.010647,misleading (observation change),disturbance -0.05; effort -0.13; raw_detections 3->4
+SITE-111,SP01,0.552742,uncertain,disturbance -0.09; effort -0.23; det_prob_p11 -0.09
+SITE-111,SP02,0.027559,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.04
+SITE-111,SP03,0.684878,likely real loss,disturbance -0.09; effort -0.23; det_prob_p11 -0.10
+SITE-111,SP04,0.007001,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.08
+SITE-111,SP05,0.141331,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.12
+SITE-111,SP06,0.271898,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.05
+SITE-111,SP07,0.027568,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.10
+SITE-111,SP08,0.012961,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.04
+SITE-111,SP09,0.009952,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.10
+SITE-111,SP10,0.007315,misleading (observation change),disturbance -0.09; effort -0.23; det_prob_p11 -0.08
+SITE-112,SP01,0.009765,misleading (observation change),effort -0.22; det_prob_p11 -0.06; raw_detections 0->1
+SITE-112,SP02,0.159293,misleading (observation change),effort -0.22
+SITE-112,SP03,0.103502,misleading (observation change),effort -0.22; det_prob_p11 -0.07
+SITE-112,SP04,0.004109,misleading (observation change),effort -0.22; det_prob_p11 -0.05; raw_detections 0->1
+SITE-112,SP05,0.109,misleading (observation change),effort -0.22; det_prob_p11 -0.09; raw_detections 2->0
+SITE-112,SP06,0.022677,misleading (observation change),effort -0.22; det_prob_p11 -0.03; raw_detections 5->2
+SITE-112,SP07,0.042142,misleading (observation change),effort -0.22; det_prob_p11 -0.07; raw_detections 1->0
+SITE-112,SP08,2.2e-05,misleading (observation change),effort -0.22; raw_detections 2->3
+SITE-112,SP09,0.323719,misleading (observation change),effort -0.22; det_prob_p11 -0.08; raw_detections 4->1
+SITE-112,SP10,0.014621,misleading (observation change),effort -0.22; det_prob_p11 -0.05; raw_detections 1->0
+SITE-113,SP01,0.776304,likely real loss,canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP02,0.005772,misleading (observation change),canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP03,0.704546,likely real loss,canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP04,0.051934,misleading (observation change),canopy -0.22; disturbance +0.10; effort -0.26
+SITE-113,SP05,0.918541,likely real loss,canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP06,0.000161,misleading (observation change),canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP07,0.784114,likely real loss,canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP08,0.009244,misleading (observation change),canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP09,0.4241,uncertain,canopy -0.22; disturbance +0.10; effort -0.23
+SITE-113,SP10,0.603457,likely real loss,canopy -0.22; disturbance +0.10; effort -0.23
+SITE-114,SP01,0.616671,likely real loss,disturbance +0.13; effort -0.32; det_prob_p11 -0.06
+SITE-114,SP02,0.142153,misleading (observation change),disturbance +0.13; effort -0.31; det_prob_p11 -0.07
+SITE-114,SP03,0.735407,likely real loss,disturbance +0.13; effort -0.32; det_prob_p11 -0.06
+SITE-114,SP04,0.011198,misleading (observation change),disturbance +0.13; effort -0.32; det_prob_p11 -0.05
+SITE-114,SP05,0.806833,likely real loss,disturbance +0.13; effort -0.33; det_prob_p11 -0.11
+SITE-114,SP06,0.007878,misleading (observation change),disturbance +0.13; effort -0.32; det_prob_p11 -0.10
+SITE-114,SP07,0.515364,uncertain,disturbance +0.13; effort -0.32; det_prob_p11 -0.07
+SITE-114,SP08,0.000752,misleading (observation change),disturbance +0.13; effort -0.32; det_prob_p11 -0.07
+SITE-114,SP09,0.016972,misleading (observation change),disturbance +0.13; effort -0.32; det_prob_p11 -0.05
+SITE-114,SP10,0.172839,misleading (observation change),disturbance +0.13; effort -0.33; det_prob_p11 -0.10
+SITE-115,SP01,0.033337,misleading (observation change),canopy -0.13; effort -0.33; det_prob_p11 -0.10
+SITE-115,SP02,0.20539,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.13
+SITE-115,SP03,0.038335,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.09
+SITE-115,SP04,0.012478,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.08
+SITE-115,SP05,0.002345,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.13
+SITE-115,SP06,0.261137,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.15
+SITE-115,SP07,0.033968,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.11
+SITE-115,SP08,0.002534,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.13
+SITE-115,SP09,0.015129,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.08
+SITE-115,SP10,0.001838,misleading (observation change),canopy -0.13; effort -0.31; det_prob_p11 -0.15
+SITE-116,SP01,0.86129,likely real loss,canopy -0.30; disturbance +0.17; effort -0.15
+SITE-116,SP02,0.002496,misleading (observation change),canopy -0.30; disturbance +0.17; effort -0.17
+SITE-116,SP03,0.922832,likely real loss,canopy -0.30; disturbance +0.17; effort -0.17
+SITE-116,SP04,0.023115,misleading (observation change),canopy -0.30; disturbance +0.17; effort -0.17
+SITE-116,SP05,0.000417,misleading (observation change),canopy -0.30; disturbance +0.17; effort -0.14
+SITE-116,SP06,0.008836,misleading (observation change),canopy -0.30; disturbance +0.17; effort -0.17
+SITE-116,SP07,0.403596,uncertain,canopy -0.30; disturbance +0.17; effort -0.17
+SITE-116,SP08,0.0,misleading (observation change),canopy -0.30; disturbance +0.17; effort -0.17
+SITE-116,SP09,0.003457,misleading (observation change),canopy -0.30; disturbance +0.17; effort -0.20
+SITE-116,SP10,0.002347,misleading (observation change),canopy -0.30; disturbance +0.17; effort -0.17
+SITE-117,SP01,0.051486,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.20
+SITE-117,SP02,8e-06,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.18
+SITE-117,SP03,0.485199,uncertain,canopy -0.32; disturbance +0.26; effort -0.20
+SITE-117,SP04,0.20287,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.20
+SITE-117,SP05,0.01393,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.20
+SITE-117,SP06,0.038613,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.20
+SITE-117,SP07,0.981623,likely real loss,canopy -0.32; disturbance +0.26; effort -0.20
+SITE-117,SP08,0.140783,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.16
+SITE-117,SP09,0.003031,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.20
+SITE-117,SP10,0.000882,misleading (observation change),canopy -0.32; disturbance +0.26; effort -0.20
+SITE-118,SP01,0.041125,uncertain,effort -0.08; det_prob_p11 +0.04; raw_detections 0->2
+SITE-118,SP02,0.002561,uncertain,effort -0.05; raw_detections 3->4
+SITE-118,SP03,0.005511,uncertain,effort -0.06; det_prob_p11 +0.05; raw_detections 3->6
+SITE-118,SP04,0.098809,uncertain,effort -0.06; det_prob_p11 +0.04
+SITE-118,SP05,0.002084,uncertain,effort -0.06; det_prob_p11 +0.05; raw_detections 0->3
+SITE-118,SP06,2.8e-05,uncertain,effort -0.06; det_prob_p11 +0.02; raw_detections 1->5
+SITE-118,SP07,0.147965,uncertain,effort -0.06; det_prob_p11 +0.05; raw_detections 0->3
+SITE-118,SP08,0.000282,uncertain,effort -0.06
+SITE-118,SP09,0.057382,uncertain,effort -0.06; det_prob_p11 +0.05
+SITE-118,SP10,0.002418,uncertain,effort -0.06; det_prob_p11 +0.03; raw_detections 0->3
+SITE-119,SP01,0.011837,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.33
+SITE-119,SP02,0.003686,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.33
+SITE-119,SP03,0.431619,uncertain,canopy -0.19; disturbance +0.19; effort -0.30
+SITE-119,SP04,0.008421,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.33
+SITE-119,SP05,0.002325,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.31
+SITE-119,SP06,0.39959,uncertain,canopy -0.19; disturbance +0.19; effort -0.33
+SITE-119,SP07,0.026992,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.33
+SITE-119,SP08,0.244561,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.33
+SITE-119,SP09,0.005392,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.33
+SITE-119,SP10,0.024171,misleading (observation change),canopy -0.19; disturbance +0.19; effort -0.33
+SITE-120,SP01,0.150414,misleading (observation change),disturbance -0.06; det_prob_p11 +0.06; raw_detections 1->0
+SITE-120,SP02,0.005131,uncertain,disturbance -0.06; det_prob_p11 +0.07
+SITE-120,SP03,0.036152,uncertain,disturbance -0.06; det_prob_p11 +0.06; raw_detections 2->3
+SITE-120,SP04,0.053767,uncertain,disturbance -0.06; det_prob_p11 +0.07; raw_detections 2->4
+SITE-120,SP05,0.000823,uncertain,disturbance -0.06; det_prob_p11 +0.08
+SITE-120,SP06,0.003485,uncertain,disturbance -0.06; det_prob_p11 +0.07; raw_detections 0->2
+SITE-120,SP07,0.010649,uncertain,disturbance -0.06; det_prob_p11 +0.07; raw_detections 1->5
+SITE-120,SP08,0.676038,likely real loss,disturbance -0.06; det_prob_p11 +0.07; raw_detections 3->0
+SITE-120,SP09,0.002404,uncertain,disturbance -0.06; det_prob_p11 +0.06
+SITE-120,SP10,0.019756,uncertain,disturbance -0.06; det_prob_p11 +0.08; raw_detections 3->4
