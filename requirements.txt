@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+soundfile
+librosa
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+tensorflow-hub
+torch
+torchvision
+hdbscan
+umap-learn
