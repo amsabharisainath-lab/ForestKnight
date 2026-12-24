@@ -1,18 +1,46 @@
-import { useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Search } from 'lucide-react'
-import { speciesData } from '../data/speciesData'
+import { getSpeciesList, type PlatformSpecies } from '../api/client'
 import SpeciesCard from '../components/species/SpeciesCard'
 import './SpeciesIndex.css'
 
 function SpeciesIndex()
 {
+    const [items, setItems] = useState<PlatformSpecies[]>([])
+    const [disclaimer, setDisclaimer] = useState('')
     const [search, setSearch] = useState('')
     const [category, setCategory] = useState('All')
+    const [loading, setLoading] = useState(true)
+    const [error, setError] = useState('')
 
-    const filteredSpecies = speciesData.filter((species) => {
+    useEffect(() => {
+        let active = true
+        getSpeciesList()
+            .then(data => {
+                if (!active) return
+                setItems(data.items)
+                setDisclaimer(data.disclaimer)
+            })
+            .catch(err => {
+                if (!active) return
+                setError(err instanceof Error ? err.message : 'Failed to load species records.')
+            })
+            .finally(() => {
+                if (active) setLoading(false)
+            })
+        return () => { active = false }
+    }, [])
+
+    const categories = useMemo(() => {
+        const set = new Set(items.map(s => s.category))
+        return ['All', ...Array.from(set).sort()]
+    }, [items])
+
+    const filteredSpecies = items.filter((species) => {
+        const q = search.toLowerCase()
         const matchesSearch =
-            species.commonName.toLowerCase().includes(search.toLowerCase()) ||
-            species.scientificName.toLowerCase().includes(search.toLowerCase())
+            species.common_name.toLowerCase().includes(q) ||
+            species.scientific_name.toLowerCase().includes(q)
 
         const matchesCategory =
             category === 'All' || species.category === category
@@ -26,8 +54,20 @@ function SpeciesIndex()
             <div className="species-heading">
                 <p className="eyebrow">FIELD DATABASE / SPECIES</p>
                 <h1>Species Index</h1>
-                <p>Explore the biodiversity recorded across our field regions.</p>
+                <p>Explore biodiversity predictions recorded in PostgreSQL from image and audio analyses.</p>
             </div>
+
+            {disclaimer && (
+                <p className="species-count" style={{ marginBottom: 16 }}>
+                    {disclaimer}
+                </p>
+            )}
+
+            {error && (
+                <p className="species-count" style={{ color: '#9f2a2a' }}>
+                    Error: {error}
+                </p>
+            )}
 
             <div className="species-toolbar">
 
@@ -45,15 +85,17 @@ function SpeciesIndex()
                     value={category}
                     onChange={(e) => setCategory(e.target.value)}
                 >
-                    <option>All</option>
-                    <option>Mammal</option>
-                    <option>Bird</option>
+                    {categories.map(cat => (
+                        <option key={cat} value={cat}>{cat}</option>
+                    ))}
                 </select>
 
             </div>
 
             <p className="species-count">
-                {filteredSpecies.length} species in this demonstration dataset
+                {loading
+                    ? 'Loading species records...'
+                    : `${filteredSpecies.length} species prediction groups from database`}
             </p>
 
             <div className="species-grid">
@@ -62,8 +104,8 @@ function SpeciesIndex()
                 ))}
             </div>
 
-            {filteredSpecies.length === 0 && (
-                <p>No matching species found.</p>
+            {!loading && !error && filteredSpecies.length === 0 && (
+                <p>No matching species records found yet. Analyze an image or audio recording in the Scanner.</p>
             )}
 
         </div>

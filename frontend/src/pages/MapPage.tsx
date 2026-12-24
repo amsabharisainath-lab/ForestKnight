@@ -1,41 +1,14 @@
-
+import { useEffect, useState } from 'react'
 import {
     MapContainer,
     TileLayer,
     Marker,
     Popup
 } from 'react-leaflet'
-
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
+import { getMapObservations, type MapObservation } from '../api/client'
 import './MapPage.css'
-
-const observations = [
-    {
-        id: 'OBS-001',
-        name: 'Nilgiri Hills',
-        species: 'Nilgiri Tahr',
-        position: [11.4064, 76.6932] as [number, number]
-    },
-    {
-        id: 'OBS-002',
-        name: 'Silent Valley',
-        species: 'Lion-tailed Macaque',
-        position: [11.0688, 76.4285] as [number, number]
-    },
-    {
-        id: 'OBS-003',
-        name: 'Eravikulam',
-        species: 'Malabar Giant Squirrel',
-        position: [10.1745, 77.0665] as [number, number]
-    },
-    {
-        id: 'OBS-004',
-        name: 'Wayanad',
-        species: 'Great Hornbill',
-        position: [11.6854, 76.1320] as [number, number]
-    }
-]
 
 const observationIcon = L.divIcon({
     className: 'forest-marker',
@@ -46,6 +19,29 @@ const observationIcon = L.divIcon({
 
 function MapPage()
 {
+    const [observations, setObservations] = useState<MapObservation[]>([])
+    const [loading, setLoading] = useState(true)
+    const [error, setError] = useState('')
+
+    useEffect(() => {
+        let active = true
+        getMapObservations()
+            .then(data => {
+                if (active) setObservations(data.items)
+            })
+            .catch(err => {
+                if (active) setError(err instanceof Error ? err.message : 'Failed to load map observations.')
+            })
+            .finally(() => {
+                if (active) setLoading(false)
+            })
+        return () => { active = false }
+    }, [])
+
+    const center: [number, number] = observations.length > 0
+        ? [observations[0].latitude, observations[0].longitude]
+        : [11.2, 76.6]
+
     return (
         <div className="map-page">
 
@@ -53,25 +49,32 @@ function MapPage()
                 <p className="eyebrow">RESEARCH / GEOGRAPHICAL DATA</p>
                 <h1>Biodiversity Map</h1>
                 <p>
-                    Explore geographical observation locations
-                    across the Western Ghats.
+                    Explore geolocated observations persisted in PostgreSQL.
                 </p>
             </div>
 
-            <div className="map-notice">
-                Demonstration locations only. These markers are not
-                verified wildlife detections.
-            </div>
+            {error && (
+                <div className="map-notice">
+                    Error loading observations: {error}
+                </div>
+            )}
+
+            {!loading && !error && observations.length === 0 && (
+                <div className="map-notice">
+                    No observations with GPS coordinates yet. Enter latitude and longitude when uploading in the Observation Scanner.
+                </div>
+            )}
 
             <div className="map-layout">
 
                 <div className="map-container">
 
                     <MapContainer
-                        center={[11.2, 76.6]}
-                        zoom={8}
+                        center={center}
+                        zoom={observations.length > 0 ? 8 : 7}
                         scrollWheelZoom={true}
                         className="leaflet-map"
+                        key={`${center[0]}-${center[1]}-${observations.length}`}
                     >
 
                         <TileLayer
@@ -83,16 +86,18 @@ function MapPage()
 
                             <Marker
                                 key={observation.id}
-                                position={observation.position}
+                                position={[observation.latitude, observation.longitude]}
                                 icon={observationIcon}
                             >
 
                                 <Popup>
-                                    <strong>{observation.name}</strong>
+                                    <strong>{observation.location}</strong>
                                     <br />
                                     {observation.species}
                                     <br />
-                                    {observation.id}
+                                    {observation.modality} · {observation.filename}
+                                    <br />
+                                    <small>{new Date(observation.timestamp).toLocaleString()}</small>
                                 </Popup>
 
                             </Marker>
@@ -107,7 +112,11 @@ function MapPage()
 
                     <h3>Observation Locations</h3>
 
-                    <p>{observations.length} sample locations</p>
+                    <p>
+                        {loading
+                            ? 'Loading locations...'
+                            : `${observations.length} geolocated record(s)`}
+                    </p>
 
                     {observations.map(observation => (
 
@@ -116,9 +125,9 @@ function MapPage()
                             <span className="location-dot"></span>
 
                             <div>
-                                <strong>{observation.name}</strong>
+                                <strong>{observation.location}</strong>
                                 <span>{observation.species}</span>
-                                <small>{observation.id}</small>
+                                <small>{observation.modality} · {observation.latitude.toFixed(4)}, {observation.longitude.toFixed(4)}</small>
                             </div>
 
                         </div>

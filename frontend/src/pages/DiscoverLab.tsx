@@ -1,20 +1,46 @@
-import { useState } from 'react'
-import { Search, AudioLines, Image, Layers, ArrowUpRight } from 'lucide-react'
-import { discoveryData } from '../data/DiscoveryData'
-import './DiscoveryLab.css'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { Search, AudioLines, Image, Layers, ArrowUpRight } from 'lucide-react'
+import { getDiscoveries, type PlatformDiscovery } from '../api/client'
+import './DiscoveryLab.css'
+
 function DiscoveryLab()
 {
+    const [items, setItems] = useState<PlatformDiscovery[]>([])
+    const [disclaimer, setDisclaimer] = useState('')
     const [search, setSearch] = useState('')
     const [filter, setFilter] = useState('All')
+    const [loading, setLoading] = useState(true)
+    const [error, setError] = useState('')
 
-    const filtered = discoveryData.filter((item) => {
+    useEffect(() => {
+        let active = true
+        getDiscoveries()
+            .then(data => {
+                if (!active) return
+                setItems(data.items)
+                setDisclaimer(data.disclaimer)
+            })
+            .catch(err => {
+                if (!active) return
+                setError(err instanceof Error ? err.message : 'Failed to load discovery records.')
+            })
+            .finally(() => {
+                if (active) setLoading(false)
+            })
+        return () => { active = false }
+    }, [])
+
+    const filtered = items.filter((item) => {
+        const q = search.toLowerCase()
         const matchesSearch =
-            item.id.toLowerCase().includes(search.toLowerCase()) ||
-            item.cluster.toLowerCase().includes(search.toLowerCase())
+            item.id.toLowerCase().includes(q) ||
+            item.title.toLowerCase().includes(q) ||
+            item.cluster.toLowerCase().includes(q) ||
+            (item.filename || '').toLowerCase().includes(q)
 
         const matchesFilter =
-            filter === 'All' || item.status === filter
+            filter === 'All' || item.status.toLowerCase() === filter.toLowerCase()
 
         return matchesSearch && matchesFilter
     })
@@ -26,31 +52,36 @@ function DiscoveryLab()
                 <p className="eyebrow">RESEARCH / DISCOVERY LAB</p>
                 <h1>Unfamiliar Observations</h1>
                 <p>
-                    Investigate biological patterns that differ from
-                    available reference data.
+                    Investigate detections flagged for low confidence, taxonomic uncertainty,
+                    or regional mismatch in PostgreSQL.
                 </p>
             </div>
 
             <div className="discovery-notice">
-                Demonstration records only. Novelty scores are illustrative,
-                not probabilities of discovering a new species.
+                {disclaimer || 'Unfamiliar or ambiguous detections reflect model uncertainty, not verified new-species discoveries.'}
             </div>
+
+            {error && (
+                <p className="discovery-empty" style={{ color: '#8A2C2C' }}>
+                    Error: {error}
+                </p>
+            )}
 
             <div className="discovery-summary">
 
                 <div>
-                    <span>TOTAL OBSERVATIONS</span>
-                    <h2>{discoveryData.length}</h2>
+                    <span>TOTAL FLAGGED</span>
+                    <h2>{loading ? '—' : items.length}</h2>
                 </div>
 
                 <div>
                     <span>UNFAMILIAR</span>
-                    <h2>{discoveryData.filter(d => d.status === 'Unfamiliar').length}</h2>
+                    <h2>{loading ? '—' : items.filter(d => d.status === 'Unfamiliar').length}</h2>
                 </div>
 
                 <div>
                     <span>HIGH PRIORITY</span>
-                    <h2>{discoveryData.filter(d => d.priority === 'High').length}</h2>
+                    <h2>{loading ? '—' : items.filter(d => d.priority === 'High').length}</h2>
                 </div>
 
             </div>
@@ -61,7 +92,7 @@ function DiscoveryLab()
                     <Search size={18} />
 
                     <input
-                        placeholder="Search observation or cluster..."
+                        placeholder="Search species, filename, or cluster..."
                         value={search}
                         onChange={e => setSearch(e.target.value)}
                     />
@@ -74,6 +105,7 @@ function DiscoveryLab()
                     <option>All</option>
                     <option>Unfamiliar</option>
                     <option>Ambiguous</option>
+                    <option>unreviewed</option>
                 </select>
 
             </div>
@@ -87,8 +119,8 @@ function DiscoveryLab()
                         <div className="discovery-card-top">
 
                             <div>
-                                <span className="observation-id">{item.id}</span>
-                                <h3>{item.cluster}</h3>
+                                <span className="observation-id">{item.filename || item.id.slice(0, 8)}</span>
+                                <h3>{item.title}</h3>
                             </div>
 
                             <span className={`priority ${item.priority.toLowerCase()}`}>
@@ -105,20 +137,20 @@ function DiscoveryLab()
                                     : <Layers size={17} />
                             }
 
-                            {item.modality}
+                            {item.modality} · {item.cluster}
                         </div>
 
                         <div className="novelty-section">
 
                             <div className="novelty-label">
-                                <span>Novelty score</span>
-                                <strong>{item.noveltyScore}/100</strong>
+                                <span>Raw model score</span>
+                                <strong>{item.raw_score != null ? item.raw_score.toFixed(4) : 'N/A'}</strong>
                             </div>
 
                             <div className="novelty-track">
                                 <div
                                     className="novelty-fill"
-                                    style={{ width: `${item.noveltyScore}%` }}
+                                    style={{ width: `${Math.min(100, Math.max(0, (item.raw_score ?? 0) * 100))}%` }}
                                 />
                             </div>
 
@@ -129,19 +161,23 @@ function DiscoveryLab()
                         </p>
 
                         <div className="nearest-examples">
-                            <span>NEAREST KNOWN EXAMPLES</span>
+                            <span>NEAREST CANDIDATES (TOP-3)</span>
 
-                            <p>{item.nearestExamples.join(' · ')}</p>
+                            <p>
+                                {item.nearest_examples.length > 0
+                                    ? item.nearest_examples.join(' · ')
+                                    : 'No candidate list recorded'}
+                            </p>
                         </div>
 
                         <div className="discovery-card-bottom">
                             <span>{item.status}</span>
                             <Link
-    to={`/discoveries/${item.id}`}
-    className="investigate-link"
->
-    Investigate <ArrowUpRight size={15} />
-</Link>
+                                to={`/discoveries/${item.id}`}
+                                className="investigate-link"
+                            >
+                                Investigate <ArrowUpRight size={15} />
+                            </Link>
                         </div>
 
                     </div>
@@ -150,9 +186,9 @@ function DiscoveryLab()
 
             </div>
 
-            {filtered.length === 0 && (
+            {!loading && !error && filtered.length === 0 && (
                 <p className="discovery-empty">
-                    No matching observations found.
+                    No unfamiliar or ambiguous detections found in PostgreSQL yet.
                 </p>
             )}
 

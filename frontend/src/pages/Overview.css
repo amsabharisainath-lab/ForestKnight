@@ -125,3 +125,92 @@
         flex-direction: column;
     }
 }
+
+.overview-notice {
+    background: #F6E6E6;
+    border: 1px solid #E2B8B8;
+    color: #8A2C2C;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.activity-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    background: white;
+    border: 1px solid #E2E3D9;
+    border-radius: 10px;
+}
+
+.activity-row-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: #EEF1E8;
+    color: #183B2B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.activity-row-body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.activity-row-body strong {
+    color: #183B2B;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.activity-row-body span {
+    color: #777E76;
+    font-size: 12px;
+}
+
+.activity-row-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.activity-row-meta small {
+    color: #888;
+    font-size: 11px;
+}
+
+.activity-badge {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 4px 8px;
+    border-radius: 12px;
+    background: #E5EDE2;
+    color: #426B4B;
+}
+
+.activity-badge.status-failed {
+    background: #F6E6E6;
+    color: #8A2C2C;
+}
+
+.activity-badge.status-running {
+    background: #F1EDE0;
+    color: #76633E;
+}

@@ -85,11 +85,15 @@ class AudioLoader:
             if len(segment) == 0:
                 break
 
-            # Pad the final incomplete window.
-            if len(segment) < window_size:
+            # Track genuine audio before padding.
+            valid_samples = len(segment)
+            valid_duration_seconds = valid_samples / self.target_sr
+
+            # Pad the final incomplete window for model compatibility.
+            if valid_samples < window_size:
                 segment = np.pad(
                     segment,
-                    (0, window_size - len(segment)),
+                    (0, window_size - valid_samples),
                 )
 
             windows.append({
@@ -98,6 +102,8 @@ class AudioLoader:
                     end / self.target_sr,
                     len(audio) / self.target_sr,
                 ),
+                "valid_samples": valid_samples,
+                "valid_duration_seconds": valid_duration_seconds,
                 "audio": segment.astype(np.float32),
             })
 
