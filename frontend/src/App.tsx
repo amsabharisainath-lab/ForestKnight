@@ -9,6 +9,7 @@ import DiscoveryDetail from './pages/DiscoveryDetail'
 import Scanner from './pages/Scanner'
 import Analytics from './pages/Analytics'
 import MapPage from './pages/MapPage'
+
 function App()
 {
     return (
@@ -21,10 +22,8 @@ function App()
                         <Route path="/" element={<Overview />} />
                         <Route path="/species" element={<SpeciesIndex />} />
                         <Route path="/species/:id" element={<SpeciesDetail />} />
-<Route path="/species" element={<SpeciesIndex />} />
                         <Route path="/discoveries" element={<DiscoveryLab />} />
                         <Route path="/discoveries/:id" element={<DiscoveryDetail />} />
-<Route path="/discoveries" element={<DiscoveryLab />} />
                         <Route path="/scanner" element={<Scanner />} />
                         <Route path="/map" element={<MapPage />} />
                         <Route path="/analytics" element={<Analytics />} />
