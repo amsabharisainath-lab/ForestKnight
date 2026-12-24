@@ -88,6 +88,66 @@
     font-size: 12px;
 }
 
+.capture-actions
+{
+    margin-top: 14px;
+}
+
+.capture-button
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border: 1px solid #829B83;
+    border-radius: 7px;
+    background: #F5F7F1;
+    color: #183B2B;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.capture-button:hover
+{
+    background: #EAF0E7;
+}
+
+.capture-button.recording
+{
+    border-color: #A34436;
+    color: #A34436;
+}
+
+.camera-preview
+{
+    display: block;
+    width: min(100%, 620px);
+    max-height: 420px;
+    margin: 22px auto 0;
+    border-radius: 9px;
+    background: #18221B;
+    object-fit: contain;
+}
+
+.recording-status,
+.capture-error
+{
+    margin: 14px 0 0;
+    font-size: 13px;
+}
+
+.recording-status
+{
+    color: #A34436;
+}
+
+.capture-error
+{
+    color: #A34436;
+}
+
 .selected-file
 {
     display: flex;

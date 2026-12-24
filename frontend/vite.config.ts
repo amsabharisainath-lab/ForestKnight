@@ -12,19 +12,19 @@ export default defineConfig({
                     groups: [
                         {
                             name: 'react-vendor',
-                            test: /node_modules\/(react|react-dom|react-router-dom)\//
+                            test: /node_modules[\\/](react|react-dom|react-router-dom)[\\/]/
                         },
                         {
                             name: 'charts',
-                            test: /node_modules\/(recharts|d3-[^/]+)\//
+                            test: /node_modules[\\/](recharts|d3-[^\\/]+)[\\/]/
                         },
                         {
                             name: 'maps',
-                            test: /node_modules\/(leaflet|react-leaflet)\//
+                            test: /node_modules[\\/](leaflet|react-leaflet)[\\/]/
                         },
                         {
                             name: 'icons',
-                            test: /node_modules\/lucide-react\//
+                            test: /node_modules[\\/]lucide-react[\\/]/
                         }
                     ]
                 }

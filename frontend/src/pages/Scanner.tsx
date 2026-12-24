@@ -1,40 +1,39 @@
 
-import { useEffect, useState } from 'react'
-import { Upload, Image, AudioLines, FileCheck, X } from 'lucide-react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Upload, Image, AudioLines, FileCheck, X, Camera, Mic, Square } from 'lucide-react'
 import './Scanner.css'
 
 function Scanner()
 {
     const [mode, setMode] = useState<'image' | 'audio'>('image')
     const [file, setFile] = useState<File | null>(null)
-    const [preview, setPreview] = useState('')
+    const preview = useMemo(() => file ? URL.createObjectURL(file) : '', [file])
     const [location, setLocation] = useState('')
     const [habitat, setHabitat] = useState('Forest')
     const [notes, setNotes] = useState('')
     const [observationDate, setObservationDate] = useState(
         new Date().toISOString().slice(0, 16)
     )
+    const [cameraStream, setCameraStream] = useState<MediaStream | null>(null)
+    const [isRecording, setIsRecording] = useState(false)
+    const [captureError, setCaptureError] = useState('')
+    const videoRef = useRef<HTMLVideoElement>(null)
+    const recorderRef = useRef<MediaRecorder | null>(null)
+    const audioChunksRef = useRef<Blob[]>([])
 
-    useEffect(() =>
-    {
-        if (!file)
-        {
-            setPreview('')
-            return
-        }
+    useEffect(() => () => cameraStream?.getTracks().forEach(track => track.stop()), [cameraStream])
+    useEffect(() => {
+        if (videoRef.current && cameraStream) videoRef.current.srcObject = cameraStream
+    }, [cameraStream])
 
-        const url = URL.createObjectURL(file)
-        setPreview(url)
-
-        return () => URL.revokeObjectURL(url)
-    }, [file])
+    useEffect(() => () => { if (preview) URL.revokeObjectURL(preview) }, [preview])
 
     function handleFile(selected: File | undefined)
     {
         if (!selected) return
 
         const validImage = ['image/jpeg', 'image/png', 'image/webp']
-        const validAudio = ['audio/wav', 'audio/mpeg', 'audio/x-wav']
+        const validAudio = ['audio/wav', 'audio/mpeg', 'audio/x-wav', 'audio/webm', 'audio/ogg', 'audio/mp4']
 
         const allowed = mode === 'image' ? validImage : validAudio
 
@@ -49,8 +48,57 @@ function Scanner()
 
     function changeMode(nextMode: 'image' | 'audio')
     {
+        cameraStream?.getTracks().forEach(track => track.stop())
+        setCameraStream(null)
+        if (recorderRef.current?.state === 'recording') recorderRef.current.stop()
+        setIsRecording(false)
+        setCaptureError('')
         setMode(nextMode)
         setFile(null)
+    }
+
+    async function startCamera()
+    {
+        setCaptureError('')
+        try { setCameraStream(await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } } })) }
+        catch { setCaptureError('Camera access was unavailable. Check your browser permissions and try again.') }
+    }
+
+    function takePhoto()
+    {
+        const video = videoRef.current
+        if (!video || !video.videoWidth) return
+        const canvas = document.createElement('canvas')
+        canvas.width = video.videoWidth
+        canvas.height = video.videoHeight
+        canvas.getContext('2d')?.drawImage(video, 0, 0)
+        canvas.toBlob(blob => {
+            if (blob) setFile(new File([blob], `field-photo-${Date.now()}.jpg`, { type: 'image/jpeg' }))
+            cameraStream?.getTracks().forEach(track => track.stop())
+            setCameraStream(null)
+        }, 'image/jpeg', 0.92)
+    }
+
+    async function toggleRecording()
+    {
+        setCaptureError('')
+        if (isRecording) { recorderRef.current?.stop(); setIsRecording(false); return }
+        try
+        {
+            const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+            const recorder = new MediaRecorder(stream)
+            audioChunksRef.current = []
+            recorder.ondataavailable = event => { if (event.data.size) audioChunksRef.current.push(event.data) }
+            recorder.onstop = () => {
+                const blob = new Blob(audioChunksRef.current, { type: recorder.mimeType || 'audio/webm' })
+                setFile(new File([blob], `field-audio-${Date.now()}.webm`, { type: blob.type }))
+                stream.getTracks().forEach(track => track.stop())
+            }
+            recorderRef.current = recorder
+            recorder.start()
+            setIsRecording(true)
+        }
+        catch { setCaptureError('Microphone access was unavailable. Check your browser permissions and try again.') }
     }
 
     function handleSubmit()
@@ -120,6 +168,22 @@ function Scanner()
                 <span className="upload-formats">
                     {mode === 'image' ? 'PNG, JPG, WEBP' : 'WAV, MP3'}
                 </span>
+
+                <div className="capture-actions">
+                    {mode === 'image' ? (
+                        <button className="capture-button" onClick={cameraStream ? takePhoto : startCamera}>
+                            <Camera size={17} /> {cameraStream ? 'Take Photo' : 'Open Camera'}
+                        </button>
+                    ) : (
+                        <button className={`capture-button ${isRecording ? 'recording' : ''}`} onClick={toggleRecording}>
+                            {isRecording ? <Square size={16} /> : <Mic size={17} />}
+                            {isRecording ? 'Stop Recording' : 'Record Audio'}
+                        </button>
+                    )}
+                </div>
+                {cameraStream && <video ref={videoRef} autoPlay playsInline muted className="camera-preview" />}
+                {isRecording && <p className="recording-status">Recording from microphone…</p>}
+                {captureError && <p className="capture-error" role="alert">{captureError}</p>}
 
             </div>
 
