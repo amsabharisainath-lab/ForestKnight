@@ -9,6 +9,7 @@ import DiscoveryDetail from './pages/DiscoveryDetail'
 import Scanner from './pages/Scanner'
 import Analytics from './pages/Analytics'
 import MapPage from './pages/MapPage'
+import Results from './pages/Results'
 
 function App()
 {
@@ -26,6 +27,7 @@ function App()
                         <Route path="/discoveries/:id" element={<DiscoveryDetail />} />
                         <Route path="/scanner" element={<Scanner />} />
                         <Route path="/map" element={<MapPage />} />
+                        <Route path="/results/:reportId" element={<Results />} />
                         <Route path="/analytics" element={<Analytics />} />
                     </Routes>
                 </main>

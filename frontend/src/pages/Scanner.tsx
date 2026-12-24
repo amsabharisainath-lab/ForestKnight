@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import {
     Upload,
     Image,
@@ -17,6 +18,7 @@ import {
     apiUrl,
     getImageHistory,
     getImageResults,
+    generateAdaptionReport,
     submitExpertFeedback,
     uploadAudio,
     uploadImage,
@@ -64,6 +66,10 @@ function Scanner()
     const [feedbackNote, setFeedbackNote] = useState('')
     const [feedbackSubmitting, setFeedbackSubmitting] = useState(false)
     const [feedbackMessage, setFeedbackMessage] = useState<Record<string, string>>({})
+    const [reportGenerating, setReportGenerating] = useState(false)
+    const [reportError, setReportError] = useState('')
+
+    const navigate = useNavigate()
 
     const preview = useMemo(() => (file ? URL.createObjectURL(file) : ''), [file])
 
@@ -120,6 +126,9 @@ function Scanner()
         setFile(null)
         setErrorMessage('')
         setStatusMessage('')
+        setReportError('')
+        setImageResult(null)
+        setAudioResult(null)
         setPhase('idle')
     }
 
@@ -131,6 +140,8 @@ function Scanner()
         setErrorMessage('')
         setStatusMessage('Uploading image to ForestKnight storage and PostgreSQL...')
         setImageResult(null)
+        setAudioResult(null)
+        setReportError('')
         setObservationId('')
 
         try {
@@ -181,6 +192,8 @@ function Scanner()
         setErrorMessage('')
         setStatusMessage('Uploading audio recording to ForestKnight storage and PostgreSQL...')
         setAudioResult(null)
+        setImageResult(null)
+        setReportError('')
         setObservationId('')
 
         try {
@@ -197,6 +210,37 @@ function Scanner()
             setPhase('error')
             setErrorMessage(err instanceof Error ? err.message : 'Audio analysis failed.')
             setStatusMessage('')
+        }
+    }
+
+    async function handleGenerateReport() {
+        const analysisId = imageResult?.analysis_id || audioResult?.analysis_id
+        const modality = imageResult ? 'image' : audioResult ? 'audio' : null
+
+        if (phase !== 'done' || !analysisId || !modality) {
+            setReportError('A completed image or audio analysis is required.')
+            return
+        }
+
+        setReportGenerating(true)
+        setReportError('')
+
+        try {
+            const response = await generateAdaptionReport(modality, analysisId)
+
+            if (response.status !== 'completed' || !response.report_id) {
+                throw new Error('The report was not completed. Please try again.')
+            }
+
+            navigate(`/results/${response.report_id}`)
+        } catch (err) {
+            setReportError(
+                err instanceof Error
+                    ? err.message
+                    : 'Failed to generate the biodiversity report.'
+            )
+        } finally {
+            setReportGenerating(false)
         }
     }
 
@@ -222,6 +266,8 @@ function Scanner()
         try {
             const res = await getImageResults(analysisId)
             setImageResult(res)
+            setAudioResult(null)
+            setReportError('')
             setObservationId(res.observation_id)
             setPhase('done')
             setStatusMessage(`Loaded analysis ${analysisId.slice(0, 8)} (${res.total_detections} detections).`)
@@ -689,6 +735,43 @@ function Scanner()
                             ))}
                         </ul>
                     </div>
+                </section>
+            )}
+
+            {(imageResult || audioResult) && phase === 'done' && (
+                <section className="results-panel report-generation-panel">
+                    <div className="results-header">
+                        <div>
+                            <p className="eyebrow">ADAPTION AI CLOUD / FINAL REPORT</p>
+                            <h2>Generate biodiversity report</h2>
+                            <p className="results-meta">
+                                Create a structured report from the completed
+                                {imageResult ? ' image' : ' audio'} analysis saved in PostgreSQL.
+                            </p>
+                        </div>
+                    </div>
+
+                    <button
+                        className="analyze-button"
+                        onClick={handleGenerateReport}
+                        disabled={reportGenerating}
+                    >
+                        {reportGenerating ? (
+                            <span className="button-inline">
+                                <Loader2 size={16} className="spin" />
+                                Generating report...
+                            </span>
+                        ) : (
+                            'Generate AI Report'
+                        )}
+                    </button>
+
+                    {reportError && (
+                        <div className="scanner-banner error">
+                            <AlertTriangle size={17} />
+                            <span>{reportError}</span>
+                        </div>
+                    )}
                 </section>
             )}
 
