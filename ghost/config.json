@@ -1,0 +1,25 @@
+{
+  "default_region": {
+    "country": "IN",
+    "state_province": "Tamil Nadu"
+  },
+  "thresholds": {
+    "species_cutoff": 0.50,
+    "rank_cutoff": 0.55,
+    "unknown_distance_threshold": 0.220,
+    "margin_threshold": 0.030,
+    "expert_match_threshold": 0.88
+  },
+  "caltech_reference_species": [
+    "opossum",
+    "coyote",
+    "rabbit",
+    "deer",
+    "raccoon",
+    "bird",
+    "bobcat",
+    "cat",
+    "squirrel",
+    "rodent"
+  ]
+}
