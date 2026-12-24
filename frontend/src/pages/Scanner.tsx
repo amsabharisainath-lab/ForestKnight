@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Upload, Image, AudioLines, FileCheck, X, Camera, Mic, Square } from 'lucide-react'
 import './Scanner.css'
+import { analyzeImage, reviewObservation, type AnalysisRecord } from '../api'
 
 function Scanner()
 {
@@ -17,6 +18,11 @@ function Scanner()
     const [cameraStream, setCameraStream] = useState<MediaStream | null>(null)
     const [isRecording, setIsRecording] = useState(false)
     const [captureError, setCaptureError] = useState('')
+    const [isSubmitting, setIsSubmitting] = useState(false)
+    const [submitError, setSubmitError] = useState('')
+    const [results, setResults] = useState<AnalysisRecord[]>([])
+    const [review, setReview] = useState('')
+    const [reviewError, setReviewError] = useState('')
     const videoRef = useRef<HTMLVideoElement>(null)
     const recorderRef = useRef<MediaRecorder | null>(null)
     const audioChunksRef = useRef<Blob[]>([])
@@ -101,15 +107,51 @@ function Scanner()
         catch { setCaptureError('Microphone access was unavailable. Check your browser permissions and try again.') }
     }
 
-    function handleSubmit()
+    async function handleSubmit()
     {
         if (!file)
         {
-            alert('Please select an observation file first.')
+            setSubmitError('Please select an observation file first.')
             return
         }
 
-        alert('Observation details saved locally. AI analysis will be available after backend integration.')
+        if (mode === 'audio')
+        {
+            setSubmitError('Audio analysis is not available because this project has no audio analysis model yet.')
+            return
+        }
+
+        setIsSubmitting(true)
+        setSubmitError('')
+        setResults([])
+        setReview('')
+        setReviewError('')
+        try
+        {
+            const records = await analyzeImage(file, {
+                station: location,
+                time: observationDate,
+                region: habitat,
+            })
+            setResults(records)
+            try
+            {
+                const summary = await reviewObservation(records, { location, habitat, notes })
+                setReview(summary)
+            }
+            catch (error)
+            {
+                setReviewError(error instanceof Error ? error.message : 'Adaption review is unavailable.')
+            }
+        }
+        catch (error)
+        {
+            setSubmitError(error instanceof Error ? error.message : 'Could not analyze this observation.')
+        }
+        finally
+        {
+            setIsSubmitting(false)
+        }
     }
 
     return (
@@ -283,9 +325,26 @@ function Scanner()
                 <button
                     className="analyze-button"
                     onClick={handleSubmit}
+                    disabled={isSubmitting}
                 >
-                    Prepare Observation
+                    {isSubmitting ? 'Analyzing…' : 'Analyze Observation'}
                 </button>
+                {submitError && <p className="capture-error" role="alert">{submitError}</p>}
+                {results.length > 0 && (
+                    <section className="analysis-results" aria-live="polite">
+                        <h3>Analysis Results</h3>
+                        {results.map((result, index) => (
+                            <article key={`${result.species}-${index}`}>
+                                <strong>{result.global_id || result.species}</strong>
+                                <span>Status: {result.status}</span>
+                                {result.confidence != null && <span>Confidence: {(result.confidence * 100).toFixed(1)}%</span>}
+                                {result.explanation && <p>{result.explanation}</p>}
+                            </article>
+                        ))}
+                        {review && <div className="adaption-review"><h4>Adaption Field Review</h4><p>{review}</p></div>}
+                        {reviewError && <p className="capture-error" role="status">Detection completed; Adaption review unavailable: {reviewError}</p>}
+                    </section>
+                )}
 
             </div>
 

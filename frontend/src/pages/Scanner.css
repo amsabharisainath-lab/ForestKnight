@@ -275,6 +275,50 @@
     background: #315940;
 }
 
+.analyze-button:disabled
+{
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.analysis-results
+{
+    margin-top: 20px;
+    padding: 18px;
+    border: 1px solid #E2E3D9;
+    border-radius: 9px;
+    background: #FAFAF7;
+}
+
+.analysis-results article,
+.adaption-review
+{
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 7px;
+    background: white;
+}
+
+.analysis-results article span
+{
+    display: block;
+    margin-top: 5px;
+    color: #456047;
+    font-size: 13px;
+}
+
+.adaption-review h4
+{
+    margin: 0 0 8px;
+    color: #183B2B;
+}
+
+.adaption-review p
+{
+    margin: 0;
+    line-height: 1.55;
+}
+
 .scanner-info
 {
     margin-top: 28px;
