@@ -1,4 +1,4 @@
-const API_BASE = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, '') || 'http://localhost:8000'
+const API_BASE = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, '') || 'http://localhost:8001'
 
 export function apiUrl(path: string): string {
     if (path.startsWith('http://') || path.startsWith('https://')) return path
@@ -407,4 +407,49 @@ export async function getMapObservations(): Promise<{ total: number; items: MapO
 
 export async function getAnalytics(): Promise<AnalyticsResponse> {
     return requestJson('/platform/analytics')
+}
+export type AdaptionReportContent = {
+    title: string
+    executive_summary: string
+    biodiversity_overview: string
+    findings: Array<{
+        species: string
+        scientific_name: string
+        identification_type: 'automated_prediction' | 'expert_confirmed'
+        evidence: string
+        confidence_note: string
+    }>
+    ecological_interpretation: string
+    limitations: string[]
+    recommendations: string[]
+}
+
+export type AdaptionReportResponse = {
+    report_id: string
+    analysis_id: string
+    observation_id?: string
+    modality: 'audio' | 'image'
+    model_name: string
+    status: string
+    report: AdaptionReportContent | null
+    error_message?: string | null
+    created_at: string
+    updated_at?: string
+}
+export async function generateAdaptionReport(
+    modality: 'audio' | 'image',
+    analysisId: string
+): Promise<AdaptionReportResponse> {
+    return requestJson<AdaptionReportResponse>(
+        `/reports/generate/${modality}/${encodeURIComponent(analysisId)}`,
+        { method: 'POST' }
+    )
+}
+
+export async function getAdaptionReport(
+    reportId: string
+): Promise<AdaptionReportResponse> {
+    return requestJson<AdaptionReportResponse>(
+        `/reports/${encodeURIComponent(reportId)}`
+    )
 }

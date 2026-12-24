@@ -1,3 +1,4 @@
+from backend.app.models.adaption_report import AdaptionReport
 from backend.app.models.observation import Observation
 from backend.app.models.audio_analysis import AudioAnalysis
 from backend.app.models.species_detection import SpeciesDetection
